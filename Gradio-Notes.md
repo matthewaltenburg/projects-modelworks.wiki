@@ -1,6 +1,45 @@
 ### Installation and Set-up
-* Ensure you have `python3-pip` installed
-* Run `pip install --upgrade gradio`
+
+In a new terminal run:
+```docker pull matimedes/southerncrossai:modelworks
+
+docker run -it --name modelworks-container -p 7860:7860 matimedes/southerncrossai:modelworks 
+```
+
+use cd to move to the dir you want to work in then run
+
+```python3 -m venv ./app/venv
+
+source ./app/venv/bin/activate
+
+pip install gradio
+
+touch ./app/app.py
+```
+
+open the app.py file and write the folling inside
+
+```
+import gradio as gr
+
+def greet(name, intensity):
+    return "Hello, " + name + "!" * int(intensity)
+
+demo = gr.Interface(
+    fn=greet,
+    inputs=["text", "slider"],
+    outputs=["text"],
+)
+
+demo.launch(server_name="0.0.0.0", server_port=7860)
+```
+save that then in the same directory run 
+```
+python ./app/app.py
+```
+open a browser and go to http://localhost:7860
 
 ### Useful Information
+* if you want to make the app.py file from the command line type vi /app.py and then press i to insert code then copy in the necessary code. Then press Esc then type `:wq` then Enter
+
 * You might want to do `docker cp "[INSERT LOCAL PATH TO YOUR FILE YOU WANT TO RUN]" [INSERT CONTAINER NAME]:[INSERT DIRECTORY OF CONTAINER YOU WANT TO SAVE THE FILE IN]`
