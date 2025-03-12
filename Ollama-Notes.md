@@ -1,5 +1,8 @@
-### Installation
+### Installation and Set-up
 * Use `curl -fsSL https://ollama.com/install.sh | sh`
+  * WARNING: This will take a while!
+* Once done, use `ollama serve`
+* After that, open a new shell and use `ollama run [insert model variable here]`
 
-### Miscellaneous
-* Very slow
+### Useful Information
+* You can read more about the models (and what variables you'd need to type) at Ollama's [Library](https://ollama.com/[library](https://ollama.com/library)) page.
