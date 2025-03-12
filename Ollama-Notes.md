@@ -1,7 +1,10 @@
 ### Installation and Set-up
 * Use `curl -fsSL https://ollama.com/install.sh | sh`
   * WARNING: This will take a while!
-* Once done, use `ollama serve`
+* Once done, `docker commit modelworks-container modelworks-image`
+* Then you can run `docker run -it --name modelworks -p 7860:7860 modelworks-image` to access it again
+
+* To run Ollama, type `ollama serve`
 * After that, open a new shell and use `ollama run [insert model variable here]`
 
 ### Useful Information
