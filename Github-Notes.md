@@ -12,6 +12,9 @@
 * You can document things through Github using [this wiki](https://github.com/southern-cross-ai/ModelWorks/wiki).
   * This can be done by editing or making a new page
   ![image](https://github.com/user-attachments/assets/d5d761ed-8069-47fb-988b-52cd143998f5)
-  * You can see all existing pages on the right-hand side:
-  ![image](https://github.com/user-attachments/assets/fc0a784d-694d-42f1-b7c8-93e6d65e09b7)
+* There is a custom sidebar you can edit (in green):
+![image](https://github.com/user-attachments/assets/4100b8aa-388f-4b16-9b53-1d28861163e6)
+  * This will just use the regular markdown
+  * Alternatively, you can just view all the existing pages of the wiki in alphabetical order (in red)
+
 
