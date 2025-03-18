@@ -1,6 +1,6 @@
-## Modelworks Wiki Navigation
+## Modelworks Wiki
 
-### Admin
+### Main
 
 * [How to use Github](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Notes)
 
