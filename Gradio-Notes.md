@@ -1,14 +1,16 @@
 ### Installation and Set-up
 
-In a new terminal run:
-```docker pull matimedes/southerncrossai:modelworks
+In a new terminal run (see below if this doesn't work):
+```
+docker pull matimedes/southerncrossai:modelworks
 
 docker run -it --name modelworks-container -p 7860:7860 matimedes/southerncrossai:modelworks 
 ```
 
 use cd to move to the dir you want to work in then run
 
-```python3 -m venv ./app/venv
+```
+python3 -m venv ./app/venv
 
 source ./app/venv/bin/activate
 
