@@ -44,3 +44,6 @@ open a browser and go to http://localhost:7860
 * If you want to make the app.py file from the command line type vi /app.py and then press i to insert code then copy in the necessary code. Then press Esc then type `:wq` then Enter
 * Otherwise, you might want to do the following if you want to test files that are already in your system but you are using a non-Linux device:
   * `docker cp "[INSERT LOCAL PATH TO YOUR FILE YOU WANT TO RUN]" [INSERT CONTAINER NAME]:[INSERT DIRECTORY OF CONTAINER YOU WANT TO SAVE THE FILE IN]`
+* Alternatively, if you already have Gradio installed in a container but did not expose the port (`-p 7860:7860`), then you can run the following:
+  * `docker commit [INSERT CONTAINER NAME] [INSERT WHAT YOU'D LIKE TO CALL YOUR NEW IMAGE]`
+  * `docker run -it --name [INSERT WHAT YOU'D LIKE TO CALL YOUR NEW CONTAINER] -p 7860:7860 [INSERT WHAT YOU'D LIKE TO CALL YOUR NEW IMAGE]`
