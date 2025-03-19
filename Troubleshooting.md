@@ -45,8 +45,9 @@
 * ***"The terminal cannot find a module named "gr", but I installed Gradio already!"***
   * Does the error trace back to `external.py` (e.g. "/app/venv/lib/python3.12/site-packages/gradio/external.py")?
     * If so, go to that file.
-    * wip
-  * (**NOTE:** This has so far only happened when using ChatInterface, so this could just be an error isolated to that)
+    * Change line 805 in accordance to the error:
+      * From `from gr.chat_interface import ChatInterface` to `from gradio.chat_interface import ChatInterface`
+  * (**NOTE:** [This has so far only happened when using ChatInterface](https://github.com/gradio-app/gradio/issues/10762), so this could just be an error isolated to that)
 
 ### Ollama-specific
 
