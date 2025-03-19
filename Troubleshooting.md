@@ -1,16 +1,37 @@
-(always feel free to update this with the errors you come across, whether you're the only one or the whole team is going through it)
+*feel free to update this with the errors you come across, whether you're the only one or the whole team is going through it (no judgement)*
+
+### Docker-specific
+
+* ***"I forgot an attribute when I made my Docker container!"***
+  * No need to start over, just do the following:
+    * Exit the docker container
+    * Run `docker commit [container name] [new image name]`
+    * Then run `docker run -it --name [new container name] [insert the attributes you missed] [new image name]`
+  * **NOTE:** This is very common when running with attributes such as "`-p 7860:7860`" (which is needed for Docker to run files on a port)
+  
 
 ### Python-specific
 
-* ***"I can't run any `pip` or `python` instructions!"***
+* ***"My terminal thinks `pip` or `python` are external instructions so I can't run them!"***
   * Are you in your Python environment?  If not, run the following:
     * `python3 -m venv ./app/venv` (if you have not set it up yet)
     * `source ./app/venv/bin/activate`
 * ***"The terminal does not recognise a module I installed!"***
-  * Ensure you are in the Python virtual environment (see above)
-  * Run (or re-run) `pip install [insert module name here]` in your terminal
-    * (be careful and make sure you run the right name!)
-  * Retry running your Python file
+  * This sometimes happens even if you installed the modules before, so do the following:
+    * Ensure you are in the Python virtual environment (see above)
+    * Run (or re-run) `pip install [insert module name here]` in your terminal
+      * (be careful and make sure you run the right name!)
+    * Retry running your Python file
+* ***"How can I make my files run in my Docker container?"***
+  * ***"I am able to access the `/app` directory!"***
+    * wip
+  * ***"I cannot access the `/app` directory!"***
+    * Type `vi ./app/[name of file]`
+    * Press `i` to insert code
+    * Copy in the necessary code
+    * Press `Esc`, type `:wq`, then `Enter`
+  * ***"I have the file on my local device already!"***
+    * You can use `docker cp "[INSERT LOCAL PATH TO YOUR FILE YOU WANT TO RUN]" [INSERT CONTAINER NAME]:[INSERT DIRECTORY OF CONTAINER YOU WANT TO SAVE THE FILE IN]` to transfer your local device's files to Ubuntu's.
 
 ### Gradio-specific
 
@@ -20,8 +41,8 @@
 * ***"The terminal cannot find a module named "gr", but I installed Gradio already!"***
   * Does the error trace back to `external.py` (e.g. "/app/venv/lib/python3.12/site-packages/gradio/external.py")?
     * If so, go to that file.
-    * Change the line `(insert)` to `(insert)`.
-    * (**NOTE:** This has so far only happened when using ChatInterface, so this could just be an error isolated to that)
+    * wip
+  * (**NOTE:** This has so far only happened when using ChatInterface, so this could just be an error isolated to that)
 
 ### Ollama-specific
 
@@ -32,3 +53,9 @@
     * Execute your Docker container again
       * You can do this by running `docker exec [container name] bash`
     * Run the Ollama file you tried to run earlier
+
+### If in case none of these helped:
+
+* Copying and pasting the error into Google might return a relevant solution (please share it here if you find it!)
+* ChatGPT might also give you a suitable solution, or at least a clue on what might be causing the problem.
+  * However, it can say the wrong or possibly harmful things at time, so please be careful!
