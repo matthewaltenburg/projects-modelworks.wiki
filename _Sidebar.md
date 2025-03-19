@@ -4,7 +4,7 @@
 
 * [Github Agile Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Agile-Guide)
 * [Github Documentation Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Documentation-Guide)
-* Troubleshooting (wip)
+* [Troubleshooting](https://github.com/southern-cross-ai/ModelWorks/wiki/Troubleshooting)
 
 ### Tools
 
