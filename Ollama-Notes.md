@@ -9,4 +9,5 @@
 
 ### Useful Information
 * You can read more about the models (and what variables you'd need to type) at Ollama's [Library](https://ollama.com/[library](https://ollama.com/library)) page.
-* Remember ***you need an instance of Ollama running in the background*** for you to use it.  This can be through `ollama serve` or any other method.
+* Remember ***you need an instance of Ollama running in the background*** for you to use it.  
+  * This can be through `ollama serve` or any other method.
