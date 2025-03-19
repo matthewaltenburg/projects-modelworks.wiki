@@ -12,6 +12,10 @@
 
 ### Python-specific
 
+* ***"My terminal does not recognise `py`/`python`/`python3` as a command!"***
+  * Have you tried the other possible aliases for this command (see the slashed terms)?
+  * If you have tried the above and it doesn't work: Have you added python to your `PATH`?
+    * wip
 * ***"My terminal thinks `pip` or `python` are external instructions so I can't run them!"***
   * Are you in your Python environment?  If not, run the following:
     * `python3 -m venv ./app/venv` (if you have not set it up yet)
