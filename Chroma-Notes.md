@@ -6,4 +6,4 @@
 
 ### Useful Information
 
-* i
+* [Official website](https://www.trychroma.com/)
