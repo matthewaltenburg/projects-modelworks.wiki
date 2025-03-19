@@ -11,7 +11,7 @@
 * [Gradio](https://github.com/southern-cross-ai/ModelWorks/wiki/Gradio-Notes)
 * [Ollama](https://github.com/southern-cross-ai/ModelWorks/wiki/Ollama-Notes)
 * [Langchain](https://github.com/southern-cross-ai/ModelWorks/wiki/Langchain-Notes)
-* Chroma (wip)
+* [Chroma](https://github.com/southern-cross-ai/ModelWorks/wiki/Chroma-Notes)
 
 ### Meeting Minutes
 
