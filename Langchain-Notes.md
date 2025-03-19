@@ -87,6 +87,10 @@ The result should look like this:
 
 ### Useful Information
 
-* If you want to make the app.py file from the command line type vi ./app/app.py and then press i to insert code then copy in the necessary code. Then press Esc then type `:wq` then Enter
+* If you want to make the app.py file from the command line:
+  * Type `vi ./app/app.py`
+  * Press `i` to insert code
+  * Copy in the necessary code
+  * Press `Esc`, type `:wq`, then Enter
 * Otherwise, you might want to do the following if you want to test files that are already in your system but you are using a non-Linux device:
   * `docker cp "[INSERT LOCAL PATH TO YOUR FILE YOU WANT TO RUN]" [INSERT CONTAINER NAME]:[INSERT DIRECTORY OF CONTAINER YOU WANT TO SAVE THE FILE IN]`
