@@ -1,6 +1,6 @@
 ## Langchain Notes
 
-### Installation and Setup
+### Installation and Setup (MAIN)
 
 * Langchain can just be downloaded through pip
 ```
@@ -10,6 +10,9 @@ pip install langchain
 ```
 source ./app/venv/bin/activate
 ```
+
+### Installation and Setup (PromptTemplate)
+* [https://python.langchain.com/api_reference/core/prompts/langchain_core.prompts.prompt.PromptTemplate.html](https://python.langchain.com/api_reference/core/prompts/langchain_core.prompts.prompt.PromptTemplate.html)
 
 ### Testing Exercise
 
