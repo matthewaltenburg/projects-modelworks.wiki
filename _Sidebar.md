@@ -15,7 +15,7 @@
 
 ### Meeting Minutes
 
-* [Week 3](insert a link here!)
+* [Week 3](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes1)
 * [Week 4](insert a link here!)
 * [Week 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes)
 
