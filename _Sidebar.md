@@ -15,9 +15,9 @@
 
 ### Meeting Minutes
 
-* [Page 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes)
-* [Page 2](insert a link here!)
-* [Page 3](insert a link here!)
+* [Week 3](insert a link here!)
+* [Week 4](insert a link here!)
+* [Week 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes)
 
 ### Header
 
