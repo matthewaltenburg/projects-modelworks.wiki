@@ -59,3 +59,4 @@
 * Copying and pasting the error into Google might return a relevant solution (please share it here if you find it!)
 * ChatGPT might also give you a suitable solution, or at least a clue on what might be causing the problem.
   * However, it can say the wrong or possibly harmful things at time, so please be careful!
+* Ask a [team member](https://github.com/southern-cross-ai/ModelWorks/tree/team), we'll be happy to help!
