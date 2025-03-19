@@ -2,7 +2,8 @@
 
 ### Main
 
-* [How to use Github](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Notes)
+* [Github Agile Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Agile-Guide)
+* [Github Documentation Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Documentation-Guide)
 
 ### Tools
 
