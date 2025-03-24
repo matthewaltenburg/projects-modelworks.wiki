@@ -5,7 +5,7 @@
 
 ### Mapping Personas
 
-* Software Developer
+* Software Developer (possibly both young and old)
 * AI Enthusiasts/Entrepreneurs/People with ideas but with no idea how to implement them
 
 ### User Stories
