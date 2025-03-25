@@ -11,8 +11,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ---
 
 ## 👥 Personas & User Stories
-- [Overview of Personas & User Stories](#) <!-- Replace with your link or additional content -->
-- *(Additional pages or details can be added here as needed.)*
+- [Overview of Personas & User Stories](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas-&-User-Stories)
 
 ---
 
