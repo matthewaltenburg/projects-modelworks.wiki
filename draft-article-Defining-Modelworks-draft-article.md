@@ -5,8 +5,7 @@
 
 ### Mapping Personas
 
-* Software Developer (possibly both young and old)
-* AI Enthusiasts/Entrepreneurs/People with ideas but with no idea how to implement them
+* More in-depth personas can be found at the [Personas](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas) page of the wiki
 
 ### User Stories
 
