@@ -10,6 +10,12 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 
 ---
 
+## 👥 Personas & User Stories
+- [Overview of Personas & User Stories](#) <!-- Replace with your link or additional content -->
+- *(Additional pages or details can be added here as needed.)*
+
+---
+
 ## 🔧 Admin
 - [Github Agile Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Agile-Guide)
 - [Github Documentation Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Documentation-Guide)
