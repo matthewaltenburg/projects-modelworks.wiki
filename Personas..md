@@ -1,4 +1,4 @@
-**Alex, a Cybersecurity Analyst 
+# **Alex, a Cybersecurity Analyst**
 
 Alex, age 34, is a cybersecurity analyst at a medium-sized tech. company in Canberra. He has been working in network security for over seven years, specialising in threat detection and incident response. He holds a degree in Computer Science majoring in cyber security. His role involves monitoring network traffic, analysing security alerts, and responding to cyber threats to protect company assets. 
 
