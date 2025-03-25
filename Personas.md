@@ -7,9 +7,15 @@ Alex has extensive experience with security tools such as SIEMs, firewalls, and 
 He sees the potential of ModelWorks' Intrusion Detection AI in reducing manual effort by providing more accurate, real-time alerts. Alex wants a system that integrates seamlessly with existing security tools, offers a clear and actionable dashboard, and improves over time by learning from new attack patterns. For him, the success of an AI-powered security solution depends on its ability to balance automation with human oversight, ensuring his team can respond quickly and effectively to emerging cyber threats. 
 
 ## Scenarios
-**1. WIP**
+**1. A Quick Fix**
 
-*WIP*
+*Tired of the Intrusion Detections at work always bringing false positives, Alex reckons that AI is the way to go for accurately predicting when an intrusion is about to occur.  However, despite his interests in the subject, Alex has not touched AI development at all, having been busy focusing on cybersecurity instead.  However, this has not stopped Alex from wanting to combine these two interests together, so he begins to seek out ways of improving his cybersecurity job’s toolset using AI.*
+
+*He comes across Modelworks’ AI pipelines, which can be used to speed up the process of building AI projects.  The UI of these pipelines are flexible, and application of these pipelines are known to be very fast, so this will help when trying to integrate it with the existing security tools back at work.  Furthermore, the tools that Modelworks’ pipelines use (such as LangChain and Ollama) allow for web interaction and a customisable UI.  These features can be used for up-to-date analysis on new attack patterns, along with bringing about the dashboard that Alex is looking for.*
+
+*Because of this, Alex believes that the pipelines will be perfect for his Intrusion Detection AI idea.  It does help that Modelworks has provided documentation surrounding how it works on its wiki, which Alex can use to learn more about AI and adjust his Intrusion Detection AI as a result.*
+
+***
 
 # **Adam, a Student Developer**
 
