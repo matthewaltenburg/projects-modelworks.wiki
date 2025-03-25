@@ -1,0 +1,7 @@
+**Alex, a Cybersecurity Analyst 
+
+Alex, age 34, is a cybersecurity analyst at a medium-sized tech. company in Canberra. He has been working in network security for over seven years, specialising in threat detection and incident response. He holds a degree in Computer Science majoring in cyber security. His role involves monitoring network traffic, analysing security alerts, and responding to cyber threats to protect company assets. 
+
+Alex has extensive experience with security tools such as SIEMs, firewalls, and endpoint protection software. However, he finds that traditional intrusion detection systems generate too many false positives, leading to wasted time and inefficient investigations. He is particularly interested in AI-driven security solutions that can intelligently distinguish between real threats and harmless anomalies. 
+
+He sees the potential of ModelWorks' Intrusion Detection AI in reducing manual effort by providing more accurate, real-time alerts. Alex wants a system that integrates seamlessly with existing security tools, offers a clear and actionable dashboard, and improves over time by learning from new attack patterns. For him, the success of an AI-powered security solution depends on its ability to balance automation with human oversight, ensuring his team can respond quickly and effectively to emerging cyber threats. 
