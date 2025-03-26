@@ -6,7 +6,7 @@ docker pull matimedes/southerncrossai:modelworks
 
 docker run -it --name modelworks-container -p 7860:7860 matimedes/southerncrossai:modelworks 
 ```
-or run with GPU
+or run container with GPU:
 ```
 docker run -it --gpus all --runtime=nvidia --name modelworks-container-gpu -p 7860:7860  matimedes/southerncrossai:modelworks /bin/bash
 ```
