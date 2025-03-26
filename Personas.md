@@ -22,6 +22,62 @@ Thanks to ModelWorks’ **real-time AI-driven detection**, Alex and his team hav
 
 ***
 
+### **User Stories for Alex, the Cybersecurity Analyst**  
+
+1. **AI-Powered Threat Prioritization**  
+   **As a** cybersecurity analyst,  
+   **I want** ModelWorks’ Intrusion Detection AI to automatically prioritize high-risk threats,  
+   **So that** I can focus my time on investigating real security incidents rather than filtering out false positives.  
+
+2. **Seamless Integration with Existing Security Tools**  
+   **As a** cybersecurity analyst,  
+   **I want** ModelWorks’ Intrusion Detection AI to integrate seamlessly with my company’s SIEM and firewall solutions,  
+   **So that** I can access all security alerts in a single interface without needing to switch between different tools.  
+
+3. **Real-Time Anomaly Detection**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI to detect unusual patterns in network traffic in real time,  
+   **So that** I can quickly identify and respond to potential security breaches before they escalate.  
+
+4. **Threat Context and Correlation**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI to correlate weak security signals such as failed authentication attempts and unusual access times,  
+   **So that** I can get a clearer picture of emerging threats without needing to manually cross-check different logs.  
+
+5. **Actionable Alerts with Confidence Scoring**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI to generate alerts with confidence scores and suggested response actions,  
+   **So that** I can quickly assess the severity of a threat and take appropriate action.  
+
+6. **Threat Visualization and Investigation Support**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI system to provide an intuitive threat visualization tool,  
+   **So that** I can easily analyze suspicious activity and explain findings to my team.  
+
+7. **Adaptive Learning for Continuous Improvement**  
+   **As a** cybersecurity analyst,  
+   **I want** ModelWorks’ AI to continuously learn from new attack patterns and security responses,  
+   **So that** its threat detection capabilities improve over time, reducing false positives and increasing accuracy.  
+
+8. **Rapid Incident Response**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI to help me quickly detect and isolate compromised machines,  
+   **So that** I can mitigate threats before they cause significant damage to company assets.  
+
+9. **Proactive Security Enhancement**  
+   **As a** cybersecurity analyst,  
+   **I want** ModelWorks’ AI to provide insights on emerging cybersecurity threats,  
+   **So that** I can implement proactive security measures to protect against future attacks.  
+
+10. **Balancing AI Automation with Human Oversight**  
+   **As a** cybersecurity analyst,  
+   **I want** the AI to balance automation with human decision-making,  
+   **So that** I remain in control of security operations while leveraging AI-driven efficiencies.  
+
+These user stories capture the key functionalities and benefits that Alex seeks from ModelWorks’ Intrusion Detection AI to improve his cybersecurity operations. Let me know if you need refinements!
+
+
+
 # **Adam, a Student Developer**
 
 Adam, age 20, has lived in Canberra for most of his life and is a third-year Software Engineering student at ANU. Adam’s deep passion for AI is what drives him to work in the ModelWorks team as part of the Tech Launcher course. Through this project, he aims to learn how to deploy models in real-world applications, a skill he plans to leverage when starting his own AI solutions business. 
