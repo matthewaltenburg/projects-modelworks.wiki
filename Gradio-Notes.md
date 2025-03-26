@@ -70,6 +70,12 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
  ![image](https://github.com/user-attachments/assets/1a8b276b-b6d9-431d-a613-d7bcd14818dd)
 
 
+### Customisation
+
+#### CSS
+More information can be found [here](https://www.gradio.app/guides/custom-CSS-and-JS)
+
+
 ### Useful Information
 
 * If you want to make the app.py file from the command line type vi /app.py and then press i to insert code then copy in the necessary code. Then press Esc then type `:wq` then Enter
