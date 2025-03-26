@@ -52,6 +52,7 @@ open a browser and go to http://localhost:7860
 More information on Interfaces can be found at [Gradio's Documentation](https://www.gradio.app/docs/gradio/interface)
 
 #### Default Interface
+* Official page on Gradio Docs: [https://www.gradio.app/docs/gradio/interface](https://www.gradio.app/docs/gradio/interface)
 * Pros:
   * Most UI elements are all in one place
     * Good for something meant for easy use (such as a chatbot)
@@ -61,6 +62,7 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
 ![image](https://github.com/user-attachments/assets/59af2e58-05e9-4733-abcd-664f8a3ea510)
 
 #### ChatInterface
+* Official page on Gradio Docs: [https://www.gradio.app/docs/gradio/chatinterface](https://www.gradio.app/docs/gradio/chatinterface)
 * Pros:
   * Good for inputs and outputs of differing types
     * e.g. This would be the perfect interface for an image generator (inputs = `"text"`, outputs = `"image"`)
@@ -69,11 +71,47 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
     * This could be unnecessary for something simpler like a chatbot
  ![image](https://github.com/user-attachments/assets/1a8b276b-b6d9-431d-a613-d7bcd14818dd)
 
+#### Blocks
+* This is not necessarily an interface, but rather a functionality of Gradio that can combine both components and interfaces
+* It does, however, have a way of distributing attributes across all components/interfaces
+  * This allows for UI to be more unique, but also uniform
+* You can set it up by pretty much stacking components and interfaces on top of each other
+  * An example can be seen below:
+```
+with gr.Blocks( ... ) as demo:
+    gr.Markdown( ... ),
+    gr.ChatInterface(
+        fn=...,
+        type="messages",
+        # ... insert any other attributes here
+    )
+    .
+    .
+    .
+```
 
-### Customisation
+### Components
+
+#### Markdown
+* Official page on Gradio Docs: [https://www.gradio.app/docs/gradio/markdown](https://www.gradio.app/docs/gradio/markdown)
+* Pros:
+  * A straightforward way of implementing simple UI changes
+    * e.g. You are able to add an image
+* Cons:
+  * HTML-like notation
+    * You can study up [here](https://www.geeksforgeeks.org/html-basics/)
+  * Can be hard to track
+    * Can you read this?
+      ![image](https://github.com/user-attachments/assets/4b8b00b8-ede0-4869-87d6-e303f2046208)
+
+
+### Customisation Options
+
+#### Attributes
+* wip
 
 #### Theming
-* Has CSS notation
+* Has CSS-like notation
 * Utils it uses (e.g. color, font) can be found [here](https://github.com/gradio-app/gradio/blob/main/gradio/themes/utils/colors.py)
 * Colours
   * Gradio has a selection of colours you can choose from (you can refer to all possible names [here]())
@@ -94,9 +132,16 @@ example_hue = gr.themes.Color(
 ```   
 * More information can be found [here](https://www.gradio.app/guides/theming-guide)
 
-#### CSS
-More information can be found [here](https://www.gradio.app/guides/custom-CSS-and-JS)
+#### CSS and JS
+* This can be achieved by just copying and pasting CSS or JS code into a `String`, turning it into a variable in Python, and assigning it as a parameter of a given interface.
+  * e.g., follow the instructions below:
+    * Make up a random bit of CSS (e.g. `.gradio-container {background-color: red}`)
+    * Make a variable (e.g. `my_css`)
+    * Write `css = "[INSERT YOUR CSS HERE]"`
+    * Within the brackets of your Gradio interface, insert "`css=my_css`")
+* More information can be found [here](https://www.gradio.app/guides/custom-CSS-and-JS)
 
+#### (more to come!)
 
 ### Useful Information
 
