@@ -8,12 +8,17 @@ He sees the potential of ModelWorks' Intrusion Detection AI in reducing manual e
 
 ## Scenarios
 **1. A Quick Fix**
+### **Scenario: Smarter Threat Detection with ModelWorks’ Intrusion Detection AI**  
 
-*Tired of the Intrusion Detections at work always bringing false positives, Alex reckons that AI is the way to go for accurately predicting when an intrusion is about to occur.  However, despite his interests in the subject, Alex has not touched AI development at all, having been busy focusing on cybersecurity instead.  However, this has not stopped Alex from wanting to combine these two interests together, so he begins to seek out ways of improving his cybersecurity job’s toolset using AI.*
+Alex starts his morning by logging into his company’s Security Information and Event Management (SIEM) system. As usual, he’s greeted by a flood of security alerts—many of which turn out to be false positives. Sifting through them to identify real threats is time-consuming and frustrating. However, ever since his company integrated **ModelWorks’ Intrusion Detection AI**, Alex’s workflow has significantly improved.  
 
-*He comes across Modelworks’ AI pipelines, which can be used to speed up the process of building AI projects.  The UI of these pipelines are flexible, and application of these pipelines are known to be very fast, so this will help when trying to integrate it with the existing security tools back at work.  Furthermore, the tools that Modelworks’ pipelines use (such as LangChain and Ollama) allow for web interaction and a customisable UI.  These features can be used for up-to-date analysis on new attack patterns, along with bringing about the dashboard that Alex is looking for.*
+Instead of manually reviewing thousands of alerts, Alex relies on the AI-powered system to **prioritize high-risk threats** and **filter out false positives**. The system continuously learns from historical attack patterns and adapts to new threats, ensuring that Alex’s team can focus on genuine security incidents rather than wasting time on harmless anomalies.  
 
-*Because of this, Alex believes that the pipelines will be perfect for his Intrusion Detection AI idea.  It does help that Modelworks has provided documentation surrounding how it works on its wiki, which Alex can use to learn more about AI and adjust his Intrusion Detection AI as a result.*
+One afternoon, the AI detects an **unusual spike in network traffic** coming from an internal server that typically has low activity. The system flags this as **a potential lateral movement attack**, where an attacker moves through the network to access sensitive data. Unlike traditional rule-based systems that might overlook such anomalies, ModelWorks’ AI **correlates multiple weak signals**—including failed authentication attempts and unusual access times—to identify a real threat.  
+
+Alex receives an **actionable alert** on his dashboard, detailing the suspicious activity with **a confidence score and suggested response actions**. Using the system’s intuitive **threat visualization tool**, he quickly assesses the situation and escalates the incident to his team. Within minutes, they isolate the compromised machine, preventing further damage.  
+
+Thanks to ModelWorks’ **real-time AI-driven detection**, Alex and his team have **reduced response time**, minimized false alarms, and **strengthened the company’s overall security posture**. Instead of spending hours manually reviewing logs, Alex can now focus on **strategic threat prevention and proactive security measures**—making his job more efficient and impactful.
 
 ***
 
