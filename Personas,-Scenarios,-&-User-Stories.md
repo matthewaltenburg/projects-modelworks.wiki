@@ -132,8 +132,6 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
    I need to access the pre-built AI deployment pipeline  
    So that I can quickly deploy a sentiment analysis model, leveraging the existing infrastructure and components (Gradio, Ollama, Chroma, LangChain) to save time and meet tight deadlines without needing to rebuild the system from scratch.
 
----
-
 ### Running Out of Time
 
 1. **As a developer**,  
