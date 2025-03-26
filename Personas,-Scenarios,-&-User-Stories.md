@@ -104,3 +104,46 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
 *Not wanting to be stuck anymore, Adam decides to refer to Modelworks' repository for its pipelines as a guidance for his Tech Launcher task.  It comes with plenty of documentation (through both its wiki and its sprint boards) and was written by people who were once in the same situation as him.  Through this, he is able to learn new tools (such as Gradio, Ollama, Chroma, and LangChain), follow certified software development practices (such as Agile, containerisation), and closely follow how a pipeline can be made from scratch, all in one place.  It helps that the Modelworks repository is easily accessible.  Instructions contained in the documentation also allow him to make a similar product to the one Modelworks was able to make, which allows him to get a feel of how to build a pipeline for both his school tasks and his personal start-up.*
 
 *As a result, he feels like this could help him both understand the content, do his task better, and be able to take part in his hobbies, in a stress-free and efficient way.*
+
+## **User Stories for Adam, the Student Developer**  
+### Streamlined AI Deployment for Product Review Sentiment Analysis
+
+1. **As a developer**,  
+   I need to update the Gradio front-end UI in the deployment pipeline  
+   So that the stakeholder's needs are met, allowing for easy input of product review text.
+
+2. **As a developer**,  
+   I need to pull a pre-trained sentiment analysis model using Ollama  
+   So that I can deploy the right model for classifying customer reviews as positive, neutral, or negative.
+
+3. **As a developer**,  
+   I need to store and organize product review data with Chroma as vector embeddings  
+   So that the sentiment analysis model can be fine-tuned and predictions are based on additional context like product ratings and categories.
+
+4. **As a developer**,  
+   I need to use LangChain to integrate all components (model, Gradio UI, and database)  
+   So that the system operates seamlessly and communication between components is smooth.
+
+5. **As a developer**,  
+   I need to containerize the system for deployment  
+   So that the model can be deployed quickly, consistently, and scalably across different environments.
+
+6. **As a developer**,  
+   I need to access the pre-built AI deployment pipeline  
+   So that I can quickly deploy a sentiment analysis model, leveraging the existing infrastructure and components (Gradio, Ollama, Chroma, LangChain) to save time and meet tight deadlines without needing to rebuild the system from scratch.
+
+---
+
+### Running Out of Time
+
+1. **As a developer**,  
+   I need to refer to the ModelWorks repository for guidance on setting up pipelines  
+   So that I can learn new tools (Gradio, Ollama, Chroma, LangChain) and follow best practices to complete my Tech Launcher task.
+
+2. **As a developer**,  
+   I need to follow Agile and containerization best practices from the ModelWorks documentation  
+   So that I can follow a structured approach to building my pipeline for both school tasks and my start-up.
+
+3. **As a developer**,  
+   I want to complete my task efficiently and with less stress  
+   So that I can balance my school projects and personal start-up endeavors.
