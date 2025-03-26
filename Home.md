@@ -30,3 +30,4 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [Week 3](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes1)
 - [Week 4](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes2)
 - [Week 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes3)
+- [Week 6](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes4)
