@@ -108,29 +108,32 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
 ## **User Stories for Adam, the Student Developer**  
 ### Streamlined AI Deployment for Product Review Sentiment Analysis
 
+### Streamlined AI Deployment for Product Review Sentiment Analysis
+### Streamlined AI Deployment for Product Review Sentiment Analysis
+
 1. **As a developer**,  
-   I need to update the Gradio front-end UI in the deployment pipeline  
-   So that the stakeholder's needs are met, allowing for easy input of product review text.
+   I want to update the Gradio front-end UI within the pre-built deployment pipeline  
+   So that I can meet the stakeholder's specific needs for allowing easy input of product review text.
 
 2. **As a developer**,  
-   I need to pull a pre-trained sentiment analysis model using Ollama  
-   So that I can deploy the right model for classifying customer reviews as positive, neutral, or negative.
+   I want to pull a pre-trained model from Ollama using the pre-built pipeline  
+   So that I can deploy a suitable model for analyzing product reviews with minimal setup.
 
 3. **As a developer**,  
-   I need to store and organize product review data with Chroma as vector embeddings  
-   So that the sentiment analysis model can be fine-tuned and predictions are based on additional context like product ratings and categories.
+   I want to organize and store product review data as vector embeddings in Chroma within the pipeline  
+   So that I can fine-tune the model with enriched data, including product ratings and categories, to improve prediction accuracy.
 
 4. **As a developer**,  
-   I need to use LangChain to integrate all components (model, Gradio UI, and database)  
-   So that the system operates seamlessly and communication between components is smooth.
+   I want to integrate the model, Gradio UI, and database using LangChain in the pipeline  
+   So that the different components communicate seamlessly, ensuring a smooth operation of the entire system.
 
 5. **As a developer**,  
-   I need to containerize the system for deployment  
-   So that the model can be deployed quickly, consistently, and scalably across different environments.
+   I want to containerize the system using the pre-built pipeline  
+   So that the model is deployed consistently and can scale across multiple environments without reconfiguration.
 
 6. **As a developer**,  
-   I need to access the pre-built AI deployment pipeline  
-   So that I can quickly deploy a sentiment analysis model, leveraging the existing infrastructure and components (Gradio, Ollama, Chroma, LangChain) to save time and meet tight deadlines without needing to rebuild the system from scratch.
+   I want to access the pre-built AI deployment pipeline  
+   So that I can quickly deploy the model, leveraging pre-integrated components like Gradio, Ollama, Chroma, and LangChain, to save time and meet tight deadlines without rebuilding the system from scratch.
 
 ### Running Out of Time
 
