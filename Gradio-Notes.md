@@ -72,6 +72,9 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
 
 ### Customisation
 
+#### Theming
+More information can be found [here](https://www.gradio.app/guides/theming-guide)
+
 #### CSS
 More information can be found [here](https://www.gradio.app/guides/custom-CSS-and-JS)
 
