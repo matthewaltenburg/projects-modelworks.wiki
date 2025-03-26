@@ -7,8 +7,8 @@ Alex has extensive experience with security tools such as SIEMs, firewalls, and 
 He sees the potential of ModelWorks' Intrusion Detection AI in reducing manual effort by providing more accurate, real-time alerts. Alex wants a system that integrates seamlessly with existing security tools, offers a clear and actionable dashboard, and improves over time by learning from new attack patterns. For him, the success of an AI-powered security solution depends on its ability to balance automation with human oversight, ensuring his team can respond quickly and effectively to emerging cyber threats. 
 
 ## Scenarios
-**1. A Quick Fix**
-### **Smarter Threat Detection with ModelWorks’ Intrusion Detection AI**  
+
+### **1. Smarter Threat Detection with ModelWorks’ Intrusion Detection AI**  
 
 Alex starts his morning by logging into his company’s Security Information and Event Management (SIEM) system. As usual, he’s greeted by a flood of security alerts—many of which turn out to be false positives. Sifting through them to identify real threats is time-consuming and frustrating. However, ever since his company integrated **ModelWorks’ Intrusion Detection AI**, Alex’s workflow has significantly improved.  
 
@@ -85,19 +85,19 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
 
 ## Scenarios
 
-**3.  Streamlined AI Deployment for Product Review Sentiment Analysis
+### **1. Streamlined AI Deployment for Product Review Sentiment Analysis**
 
-*After successfully building an AI deployment pipeline for a previous project, Adam’s team is tasked with deploying a new AI model for a stakeholder with a very tight deadline. The AI model needed this time is a sentiment analysis model, designed to analyze customer reviews and predict whether the review is positive, neutral, or negative. Since Adam’s team has already set up a deployment pipeline, the process is much more streamlined. 
+*After successfully building an AI deployment pipeline for a previous project, Adam’s team is tasked with deploying a new AI model for a stakeholder with a very tight deadline. The AI model needed this time is a sentiment analysis model, designed to analyze customer reviews and predict whether the review is positive, neutral, or negative. Since Adam’s team has already set up a deployment pipeline, the process is much more streamlined.* 
 
-*The first task Adam and his team need to do is update the front end using Gradio. Since Gradio is already integrated into their pipeline, they only need to modify the Gradio Python file to adjust the user interface as per the stakeholder’s needs and allow for input of product review as text.  Next, Adam’s team uses Ollama to pull a pre-trained sentiment analysis model that’s suitable for classifying product reviews. The model is selected based on its previous training and ability to handle textual data efficiently.  
+*The first task Adam and his team need to do is update the front end using Gradio. Since Gradio is already integrated into their pipeline, they only need to modify the Gradio Python file to adjust the user interface as per the stakeholder’s needs and allow for input of product review as text.  Next, Adam’s team uses Ollama to pull a pre-trained sentiment analysis model that’s suitable for classifying product reviews. The model is selected based on its previous training and ability to handle textual data efficiently.*  
 
-*Once the model is in place, the next step is to fine-tune it with product review data. Adam’s team uses Chroma (already integrated in the pipeline) to store and organize product review data as vector embeddings, including metadata such as product ratings (from 1 to 5 stars) and categories (electronics, books, clothing, etc.). They pull relevant data from the online store’s database, which helps fine-tune the sentiment analysis model, enabling fast retrieval and enhancing predictions based on additional context like product type and review ratings. 
+*Once the model is in place, the next step is to fine-tune it with product review data. Adam’s team uses Chroma (already integrated in the pipeline) to store and organize product review data as vector embeddings, including metadata such as product ratings (from 1 to 5 stars) and categories (electronics, books, clothing, etc.). They pull relevant data from the online store’s database, which helps fine-tune the sentiment analysis model, enabling fast retrieval and enhancing predictions based on additional context like product type and review ratings.*
 
-*The processed review data is fed into the model to fine-tune its predictions. Since LangChain is already integrated into the pipeline, it allows Adam’s team to seamlessly link the model, the Gradio UI, and the database, ensuring smooth communication between all components. This integration enables the team to efficiently manage the system and ensure its smooth operation. 
+*The processed review data is fed into the model to fine-tune its predictions. Since LangChain is already integrated into the pipeline, it allows Adam’s team to seamlessly link the model, the Gradio UI, and the database, ensuring smooth communication between all components. This integration enables the team to efficiently manage the system and ensure its smooth operation.*
 
-*Finally, since all the components are already set up in containers, Adam and his team are able to deploy the AI model quickly and efficiently. The containerized system ensures that the deployment is consistent, scalable, and easily transferable across environments. The AI deployment pipeline that Adam and his team built enables them to deploy this new model within a matter of hours, meeting the tight deadline with ease. 
+*Finally, since all the components are already set up in containers, Adam and his team are able to deploy the AI model quickly and efficiently. The containerized system ensures that the deployment is consistent, scalable, and easily transferable across environments. The AI deployment pipeline that Adam and his team built enables them to deploy this new model within a matter of hours, meeting the tight deadline with ease.*
 
-**2. Running Out of Time**
+### **1. 2. Running Out of Time**
 
 *Due to the inexperience with the many tools he has to use, Adam finds himself spending more time seeking help on Google rather than doing what he was supposed to do.  It does not help that he lives in a small place like Canberra, so he does not know who to refer to for any assistance.  This has resulted in him losing a lot of time, which he would rather spend on working on his start-up.*
 
