@@ -53,6 +53,8 @@
 - Maintain up-to-date project board, documentation, and webpage.
 - Consider integrating brief morning stand-ups if the team feels it will enhance coordination.
 
+### Reflection
+[White board notes](https://media.discordapp.net/attachments/1346623704355831924/1354279621276864583/IMG_4742.jpg?ex=67e4b6af&is=67e3652f&hm=74aea119388df7cc033768c8ac4cc4df7a6795918c954ca0ef0b2813bba16fcf&)
 ---
 
 ## Next Meeting / Sprint Preview
