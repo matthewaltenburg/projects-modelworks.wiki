@@ -1,4 +1,4 @@
-# **Alex, a Cybersecurity Analyst**
+# **Persona: Alex, a Cybersecurity Analyst**
 
 Alex, age 34, is a cybersecurity analyst at a medium-sized tech. company in Canberra. He has been working in network security for over seven years, specialising in threat detection and incident response. He holds a degree in Computer Science majoring in cyber security. His role involves monitoring network traffic, analysing security alerts, and responding to cyber threats to protect company assets. 
 
@@ -75,7 +75,7 @@ Thanks to ModelWorks’ **real-time AI-driven detection**, Alex and his team hav
 
 
 
-# **Adam, a Student Developer**
+# **Persona: Adam, a Student Developer**
 
 Adam, age 20, has lived in Canberra for most of his life and is a third-year Software Engineering student at ANU. Adam’s deep passion for AI is what drives him to work in the ModelWorks team as part of the Tech Launcher course. Through this project, he aims to learn how to deploy models in real-world applications, a skill he plans to leverage when starting his own AI solutions business. 
 
@@ -97,7 +97,7 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
 
 *Finally, since all the components are already set up in containers, Adam and his team are able to deploy the AI model quickly and efficiently. The containerized system ensures that the deployment is consistent, scalable, and easily transferable across environments. The AI deployment pipeline that Adam and his team built enables them to deploy this new model within a matter of hours, meeting the tight deadline with ease.*
 
-### **1. 2. Running Out of Time**
+### **2. Running Out of Time**
 
 *Due to the inexperience with the many tools he has to use, Adam finds himself spending more time seeking help on Google rather than doing what he was supposed to do.  It does not help that he lives in a small place like Canberra, so he does not know who to refer to for any assistance.  This has resulted in him losing a lot of time, which he would rather spend on working on his start-up.*
 
