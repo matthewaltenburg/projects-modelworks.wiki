@@ -73,6 +73,7 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
 ### Customisation
 
 #### Theming
+* Has CSS notation
 More information can be found [here](https://www.gradio.app/guides/theming-guide)
 
 #### CSS
