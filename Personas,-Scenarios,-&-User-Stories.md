@@ -74,8 +74,6 @@ Thanks to ModelWorks’ **real-time AI-driven detection**, Alex and his team hav
    **I want** the AI to balance automation with human decision-making,  
    **So that** I remain in control of security operations while leveraging AI-driven efficiencies.  
 
-These user stories capture the key functionalities and benefits that Alex seeks from ModelWorks’ Intrusion Detection AI to improve his cybersecurity operations. Let me know if you need refinements!
-
 
 
 # **Adam, a Student Developer**
