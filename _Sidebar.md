@@ -1,4 +1,4 @@
-## 📖 : Modelworks Wiki
+## 📖 : ModelWorks Wiki
 
 ### Main
 * [Shared Product Vision](https://github.com/southern-cross-ai/ModelWorks/wiki/Shared-Product-Vision)
