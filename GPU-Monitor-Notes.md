@@ -24,3 +24,6 @@ or
 watch -n 1 nvidia-smi
 ```
 > ⚠️Note: Do not use the nvtop command, as starting it in a new terminal may cause monitoring conflicts.
+
+<img width="509" alt="1742949790491" src="https://github.com/user-attachments/assets/1309be04-8d93-4e9c-baf2-af03a2bbf921" />
+
