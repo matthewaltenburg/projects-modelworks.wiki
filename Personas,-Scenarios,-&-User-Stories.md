@@ -108,9 +108,6 @@ Since the ModelWorks project involves building multiple AI-driven projects, havi
 ## **User Stories for Adam, the Student Developer**  
 ### Streamlined AI Deployment for Product Review Sentiment Analysis
 
-### Streamlined AI Deployment for Product Review Sentiment Analysis
-### Streamlined AI Deployment for Product Review Sentiment Analysis
-
 1. **As a developer**,  
    I want to update the Gradio front-end UI within the pre-built deployment pipeline  
    So that I can meet the stakeholder's specific needs for allowing easy input of product review text.
