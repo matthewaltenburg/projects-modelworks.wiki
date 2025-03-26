@@ -6,7 +6,8 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 
 ## 📚 Main
 - [Shared Product Vision](https://github.com/southern-cross-ai/ModelWorks/wiki/Shared-Product-Vision)
-- [Personas](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas)
+- [Personas, Scenarios, & User Stories](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas,-Scenarios,-&-User-Stories)
+- [Project Milestones](https://github.com/southern-cross-ai/ModelWorks/wiki/Project-Milestones)
 
 ---
 
