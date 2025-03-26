@@ -45,6 +45,31 @@ python ./app/app.py
 ```
 open a browser and go to http://localhost:7860
 
+
+### Interfaces
+
+#### General
+More information on Interfaces can be found at [Gradio's Documentation](https://www.gradio.app/docs/gradio/interface)
+
+#### Default Interface
+* Pros:
+  * Most UI elements are all in one place
+    * Good for something meant for easy use (such as a chatbot)
+* Cons:
+  * Limited input and output options
+    * Expects text inputs and outputs only
+![image](https://github.com/user-attachments/assets/59af2e58-05e9-4733-abcd-664f8a3ea510)
+
+#### ChatInterface
+* Pros:
+  * Good for inputs and outputs of differing types
+    * e.g. This would be the perfect interface for an image generator (inputs = `"text"`, outputs = `"image"`)
+* Cons:
+  * Components are all separated
+    * This could be unnecessary for something simpler like a chatbot
+ ![image](https://github.com/user-attachments/assets/1a8b276b-b6d9-431d-a613-d7bcd14818dd)
+
+
 ### Useful Information
 
 * If you want to make the app.py file from the command line type vi /app.py and then press i to insert code then copy in the necessary code. Then press Esc then type `:wq` then Enter
