@@ -8,7 +8,7 @@ He sees the potential of ModelWorks' Intrusion Detection AI in reducing manual e
 
 ## Scenarios
 **1. A Quick Fix**
-### **Scenario: Smarter Threat Detection with ModelWorks’ Intrusion Detection AI**  
+### **Smarter Threat Detection with ModelWorks’ Intrusion Detection AI**  
 
 Alex starts his morning by logging into his company’s Security Information and Event Management (SIEM) system. As usual, he’s greeted by a flood of security alerts—many of which turn out to be false positives. Sifting through them to identify real threats is time-consuming and frustrating. However, ever since his company integrated **ModelWorks’ Intrusion Detection AI**, Alex’s workflow has significantly improved.  
 
