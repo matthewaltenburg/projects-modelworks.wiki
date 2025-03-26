@@ -74,7 +74,25 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
 
 #### Theming
 * Has CSS notation
-More information can be found [here](https://www.gradio.app/guides/theming-guide)
+* Utils it uses (e.g. color, font) can be found [here](https://github.com/gradio-app/gradio/blob/main/gradio/themes/utils/colors.py)
+* Colours
+  * Gradio has a selection of colours you can choose from (you can refer to all possible names [here]())
+  * You can make custom Gradio colours by typing the following:
+```
+example_hue = gr.themes.Color(
+                c50=[colour 1], # colour of chatwindow (light)*
+                c100=[colour 2], # text colour outside
+                c200=[colour 3], # text/icon colour of chatwindow (dark), inside of textbox (light)
+                c300=[colour 4], # what
+                c400=[colour 5],
+                c500=[colour 6], # text/icon inside chatwindow (light)
+                c600=[colour 7],
+                c700=[colour 8], # inside textbox/textbubble, border (dark)*
+                c800=[colour 9], # outside textbox (dark), text colour (light)*
+                c900=[colour 10], # colour of chatwindow*
+                c950=[colour 11]), # error colour and dark mode settings window
+```   
+* More information can be found [here](https://www.gradio.app/guides/theming-guide)
 
 #### CSS
 More information can be found [here](https://www.gradio.app/guides/custom-CSS-and-JS)
