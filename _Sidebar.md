@@ -2,7 +2,7 @@
 
 ### Main
 * [Shared Product Vision](https://github.com/southern-cross-ai/ModelWorks/wiki/Shared-Product-Vision)
-* [Personas](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas)
+* [Personas, Scenarios, & User Stories](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas,-Scenarios,-&-User-Stories)
 
 ### Admin
 * [Github Agile Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Agile-Guide)
