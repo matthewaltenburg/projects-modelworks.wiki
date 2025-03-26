@@ -23,6 +23,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [Ollama Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Ollama-Notes)
 - [Langchain Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Langchain-Notes)
 - [Chroma Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Chroma-Notes)
+- [GPU Monitor Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/GPU-Monitor-Notes)
 
 ---
 
