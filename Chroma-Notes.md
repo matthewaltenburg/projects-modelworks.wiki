@@ -2,7 +2,10 @@
 
 ### Installation and Setup
 
-* h
+* Chroma can be installed through Python using the following line:
+  * ```pip install chromadb```
+
+[add more here]
 
 ### Useful Information
 
