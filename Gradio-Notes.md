@@ -72,6 +72,7 @@ More information on Interfaces can be found at [Gradio's Documentation](https://
  ![image](https://github.com/user-attachments/assets/1a8b276b-b6d9-431d-a613-d7bcd14818dd)
 
 #### Blocks
+* Official page on Gradio Docs: [https://www.gradio.app/docs/gradio/blocks](https://www.gradio.app/docs/gradio/blocks)
 * This is not necessarily an interface, but rather a functionality of Gradio that can combine both components and interfaces
 * It does, however, have a way of distributing attributes across all components/interfaces
   * This allows for UI to be more unique, but also uniform
@@ -109,6 +110,7 @@ with gr.Blocks( ... ) as demo:
       ![image](https://github.com/user-attachments/assets/4b8b00b8-ede0-4869-87d6-e303f2046208)
 
 #### Rows
+* Official page on Gradio Docs: [https://www.gradio.app/docs/gradio/row](https://www.gradio.app/docs/gradio/row)
 * This is another functionality of Gradio that can connect components/interfaces together.  This time, it groups components/interfaces side by side, as seen below ([code credit (thank you!)](https://github.com/southern-cross-ai/ModelWorks/tree/pdf_reader_bot)):
 ![image](https://github.com/user-attachments/assets/fb57a2a9-3984-4c21-89d3-9d471abaf008)
 ```
