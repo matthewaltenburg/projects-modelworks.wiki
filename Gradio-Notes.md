@@ -91,9 +91,20 @@ with gr.Blocks( ... ) as demo:
 ```
 
 #### Rows
-* This is another functionality of Gradio that can connect components/interfaces together.  This time, it groups components/interfaces side by side, as seen below:
+* This is another functionality of Gradio that can connect components/interfaces together.  This time, it groups components/interfaces side by side, as seen below ([code credit (thank you!)](https://github.com/southern-cross-ai/ModelWorks/tree/pdf_reader_bot)):
 ![image](https://github.com/user-attachments/assets/fb57a2a9-3984-4c21-89d3-9d471abaf008)
 ```
+with gr.Blocks() as demo:
+    .
+    .
+    .
+    # Places two or more components side by side
+    with gr.Row():
+        pdf_input = gr.File(label="📤 Upload PDF file", type="filepath")
+        pdf_output = gr.Textbox(label="📊 Processing Result")
+    .
+    .
+    .
 ```
 
 ### Components
