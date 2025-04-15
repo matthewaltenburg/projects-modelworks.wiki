@@ -23,7 +23,7 @@ pip install gradio
 touch ./app/app.py
 ```
 
-open the app.py file and write the folling inside
+open the app.py file and write the following inside
 
 ```
 import gradio as gr
@@ -90,6 +90,12 @@ with gr.Blocks( ... ) as demo:
     .
 ```
 
+#### Rows
+* This is another functionality of Gradio that can connect components/interfaces together.  This time, it groups components/interfaces side by side, as seen below:
+![image](https://github.com/user-attachments/assets/fb57a2a9-3984-4c21-89d3-9d471abaf008)
+```
+```
+
 ### Components
 
 #### Markdown
@@ -97,8 +103,11 @@ with gr.Blocks( ... ) as demo:
 * Pros:
   * A straightforward way of implementing simple UI changes
     * e.g. You are able to add an image
+  * Pretty simple once you get the hang of the Markdown language
 * Cons:
-  * HTML-like notation
+  * Probably won't be that useful if you have no idea how Markdown works
+    * You can study up [here](https://www.markdownguide.org/)
+  * You can choose to have more complex Markdown, but it will requires HTML-like notation
     * You can study up [here](https://www.geeksforgeeks.org/html-basics/)
   * Can be hard to track
     * Can you read this?
