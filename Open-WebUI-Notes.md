@@ -6,7 +6,7 @@ In a new terminal run (see below if this doesn't work):
 ```
 docker run -it --name [INSERT CONTAINER NAME] -p 8080:8080 southerncrossai/modelworks:modelworks 
 ```
-(or, alternatively, to run container with GPU:)
+or, alternatively, to run container with GPU:
 ```
 docker run -it --gpus all --runtime=nvidia --name [INSERT CONTAINER NAME] -p 8080:8080 southerncrossai/modelworks:modelworks /bin/bash
 ```
