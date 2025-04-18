@@ -41,15 +41,27 @@ After this, you can open a browser and go to http://localhost:8080
 
 ### Navigating Open WebUI
 
-Once you visit http://localhost:8080 you are greeted to a login page:
+If this is your first time, you would need to create an admin account to access the rest of Open WebUI.  
+![image](https://github.com/user-attachments/assets/87dfd903-4e36-4ed8-845c-313f3b9ee02a)
+
+You can do so by entering your email, name, and any password you'd like.  
+![image](https://github.com/user-attachments/assets/cf133254-1a11-4bcf-bdc1-54bd5f8bfc44)
+
+Otherwise, just log in with your pre-existing credentials.
 ![image](https://github.com/user-attachments/assets/a34fe309-1ab0-4531-ba1c-b807d7de5421)
 
-If you haven't signed up already, you can do so by entering your email, name, and any password you'd like.  Otherwise, just log in with your pre-existing credentials.
-
 After this, you should be greeted by the following page:
-![image](https://github.com/user-attachments/assets/204e9a46-6026-400c-9ac8-ecec884b128f)
+![image](https://github.com/user-attachments/assets/947fd5a0-3db3-40e9-a707-6d66437931af)
 
-If the appropriate instances are being run in the background, you can access them around the top-left corner of the chat window:
+If the appropriate instances are being run in the background, you can access your models around the top-left corner of the chat window:
+![image](https://github.com/user-attachments/assets/29c352cb-8389-4016-b7c5-613b2e0e65de)
 ![image](https://github.com/user-attachments/assets/05fdd905-0d94-4bb5-92fe-fb3d57c7e656)
+* Again, this guide assumes you have downloaded Ollama in your container.  If you haven't done so already, [install the models you'd like to use](https://github.com/southern-cross-ai/ModelWorks/wiki/Ollama-Notes).
+
+Another important tab to visit is the Workspaces one located near the top-left corner of your whole screen:
+![image](https://github.com/user-attachments/assets/d2a98920-3e9e-4c48-9990-ad7eea504a37)
+
+From there you can locate your models, knowledge, prompts, and tools, which can help with customising and improving your UI:
+![image](https://github.com/user-attachments/assets/c7e2b7db-92fc-48dd-ba6c-5a793cc62451)
 
 
