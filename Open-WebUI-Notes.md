@@ -39,6 +39,8 @@ ollama serve
 
 After this, you can open a browser and go to http://localhost:8080
 
+***
+
 ### Navigating Open WebUI
 
 If this is your first time, you would need to create an admin account to access the rest of Open WebUI.  
@@ -63,5 +65,7 @@ Another important tab to visit is the Workspaces one located near the top-left c
 
 From there you can locate your models, knowledge, prompts, and tools, which can help with customising and improving your UI:
 ![image](https://github.com/user-attachments/assets/c7e2b7db-92fc-48dd-ba6c-5a793cc62451)
+
+***
 
 
