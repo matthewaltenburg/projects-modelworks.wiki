@@ -66,6 +66,16 @@ Another important tab to visit is the Workspaces one located near the top-left c
 From there you can locate your models, knowledge, prompts, and tools, which can help with customising and improving your UI:
 ![image](https://github.com/user-attachments/assets/c7e2b7db-92fc-48dd-ba6c-5a793cc62451)
 
+
+### Features
+
+#### Response Ratings
+
+When a model sends a response, Open WebUI gives the user the option to rate it:
+![test](https://s4.ezgif.com/tmp/ezgif-4425875edf3dad.gif)
+
+This can be used for features involving assessing the confidence or satisfaction score related to the model's responses.
+
 ***
 
 
