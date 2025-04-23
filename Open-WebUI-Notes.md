@@ -72,7 +72,7 @@ From there you can locate your models, knowledge, prompts, and tools, which can 
 #### Response Ratings
 
 When a model sends a response, Open WebUI gives the user the option to rate it:
-![test](https://s4.ezgif.com/tmp/ezgif-4425875edf3dad.gif)
+![test](https://i.imgur.com/MgeiImj.gif)
 
 This can be used for features involving assessing the confidence or satisfaction score related to the model's responses.
 
