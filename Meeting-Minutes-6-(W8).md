@@ -40,7 +40,7 @@
 - **Gradio Sample UI**: Immediate focus as per Matthew’s current recommendation.
 - **Open WebUI Sample UI**: Longer-term transition based on Matthew’s future vision.
 
-#### Milestone PBIs:
+#### Possible Milestone PBIs:
 - Develop a UI featuring "Model Works" branding.
 - Create multiple sample UIs to gather stakeholder expectations.
 - Refine and improve the UI based on stakeholder feedback.
@@ -57,7 +57,7 @@
 
 **Goal:** Build a highly flexible deployment pipeline for the AI and UI components.
 
-#### Milestone PBIs:
+#### Possible Milestone PBIs:
 - Create a UI script that allows easy swapping between different UI layouts via a file path.
 - Develop a script inside the AI container that enables simple switching of the AI model (e.g., by changing a few configuration fields).
 
