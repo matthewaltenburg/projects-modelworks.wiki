@@ -40,4 +40,4 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ---
 
 ## 🤬 Procedure to Resolve Team Conflicts
-💋💋
+- 
