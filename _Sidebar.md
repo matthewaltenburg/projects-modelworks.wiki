@@ -39,5 +39,5 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 
 ---
 
-## 🤬 Procedure to Resolve Team Conflicts
-- [Procedure](https://github.com/southern-cross-ai/ModelWorks/wiki/Procedure-to-Resolve-Conflicts)
+## 🤗 Team
+- [Procedure to Resolve Conflicts](https://github.com/southern-cross-ai/ModelWorks/wiki/Procedure-to-Resolve-Conflicts)
