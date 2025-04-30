@@ -22,7 +22,7 @@ Normally, with 4 team members, each contribution would carry equal weight (25%).
 The remaining 41.7% is distributed equally among the other team members (13.9% each).
 
 ### Final Calculated Story Point
-(4 * 0.583) + (2 * 0.139) + (3 * 0.139) + (6 * 0.139) ≈ 2.332 + 0.278 + 0.417 + 0.833 ≈ 3.86
+    (4 * 0.583) + (2 * 0.139) + (3 * 0.139) + (6 * 0.139) ≈ 2.332 + 0.278 + 0.417 + 0.833 ≈ 3.86
 
 **Rounded Story Point: 4**
 
