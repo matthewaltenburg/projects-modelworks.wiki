@@ -43,21 +43,9 @@ Adopted the [Story-Point Estimation Strategy](https://github.com/southern-cross-
     - Use any extra capacity to handle urgent “ad-hoc” tasks without derailing sprint goals  
  3. **Proactive stakeholder engagement:**  
     - Present concrete examples (e.g., UI mockups)  
-    - Ask clarifying questions on unclear requirements  
-
----
-
-## 6. Assignment of Tasks
-| Team Member | Task            |
-| ----------- | ----------------|
-| **Jana**    | [To be defined] |
-| **Xuan**    | [To be defined] |
-| **Scarlet** | [To be defined] |
-| **Jaylee**  | [To be defined] |
-| **Arnav**   | [To be defined] |
-| **Tom**     | [To be defined] |
-| **Josh**    | [To be defined] |
-
+    - Ask clarifying questions on unclear requirements 
+<img width="689" alt="image" src="https://github.com/user-attachments/assets/092a3e80-2f7a-4134-8f43-774668cfc69e" />
+ 
 ---
 
 ## 7. Next Sprint Preview
