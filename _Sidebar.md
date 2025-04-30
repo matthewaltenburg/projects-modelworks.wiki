@@ -38,3 +38,6 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [Week 8](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-6-(W8))
 
 ---
+
+## 🤬 Procedure to Resolve Team Conflicts
+💋💋
