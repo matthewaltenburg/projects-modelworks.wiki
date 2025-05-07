@@ -22,6 +22,9 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 
 ## 🛠 Tools
 - [Gradio Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Gradio-Notes)
+- Javascript Notes
+  - [Backend](https://github.com/southern-cross-ai/ModelWorks/wiki/Javascript-Notes-(Backend))
+  - [Frontend](https://github.com/southern-cross-ai/ModelWorks/wiki/Javascript-Notes-(Frontend))
 - [Ollama Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Ollama-Notes)
 - [Langchain Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Langchain-Notes)
 - [Chroma Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Chroma-Notes)
