@@ -98,9 +98,3 @@ Then go to `http://localhost:7860/[INSERT NAME OF APP]` to access what you wrote
 * Point
 
 ---
-
-# FRONTEND
-
----
-
-## Pt. 1 - Javascript React
