@@ -31,6 +31,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [GPU Monitor Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/GPU-Monitor-Notes)
 - [Open WebUI Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Open-WebUI-Notes)
 - [Web Search Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Web-Search-Notes)
+- [Chat History Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Conversation-History-Notes)
 
 ---
 
