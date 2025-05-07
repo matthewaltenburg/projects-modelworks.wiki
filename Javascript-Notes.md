@@ -1,23 +1,29 @@
 ## Pt. 1 - Django
 
 ### Installation and Set-Up
+* Open your Python environment
 ```
-source venv
+source ./app/venv/bin/activate
 ```
+* Then, install Django using the following:
 ```
 pip install django
 ```
+* Now, to start off, you should make your own project.  You can do this by running this in your terminal:
 ```
 django-admin startproject [INSERT NAME OF PROJECT]
 ```
+* For convenience, switch to the project folder
 ```
 cd [INSERT NAME OF PROJECT]
 ```
+* And try and run it on the host:
 ```
 python manage.py runserver 0.0.0.0:7860
 ```
 You should get this upon visiting http://localhost:7860/:
 ![image](https://github.com/user-attachments/assets/1402f08c-b43a-4630-815e-7cb9250271d4)
+(otherwise, you might need to debug!)
 
 ### Making Pages
 ```
