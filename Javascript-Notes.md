@@ -1,3 +1,7 @@
+# BACKEND
+
+---
+
 ## Pt. 1 - Django
 
 ### Installation and Set-Up
@@ -78,3 +82,25 @@ Then go to `http://localhost:7860/[INSERT NAME OF APP]` to access what you wrote
 (wip)
 * https://www.w3schools.com/django/django_templates.php
 * https://www.geeksforgeeks.org/how-to-connect-django-with-reactjs/
+
+---
+
+## Pt. 2 - Flask
+
+### Installation and Set-Up
+* Point
+* Point
+* Point
+
+### Header
+* Point
+* Point
+* Point
+
+---
+
+# FRONTEND
+
+---
+
+## Pt. 1 - Javascript React
