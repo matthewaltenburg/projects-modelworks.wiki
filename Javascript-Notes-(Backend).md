@@ -88,9 +88,14 @@ Then go to `http://localhost:7860/[INSERT NAME OF APP]` to access what you wrote
 ## Pt. 2 - Flask
 
 ### Installation and Set-Up
-* Point
-* Point
-* Point
+* Open your Python environment
+```
+source ./app/venv/bin/activate
+```
+* Then, install Flask using the following:
+```
+pip install flask
+```
 
 ### Header
 * Point
