@@ -99,3 +99,14 @@ pip install flask
 * (wip) for changing host: https://www.geeksforgeeks.org/changing-host-ip-address-in-flask/
 
 ---
+
+## Pt. 2 - Flask
+
+### Installation and Set-Up
+* Open your Python environment
+```
+source ./app/venv/bin/activate
+```
+* Then, install FastAPI using the following:
+
+---
