@@ -96,10 +96,6 @@ source ./app/venv/bin/activate
 ```
 pip install flask
 ```
-
-### Header
-* Point
-* Point
-* Point
+* (wip) for changing host: https://www.geeksforgeeks.org/changing-host-ip-address-in-flask/
 
 ---
