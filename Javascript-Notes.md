@@ -49,10 +49,19 @@ urlpatterns = [
 ]
 ```
 * Go back to the main project folder and go to its `urls.py` file
-* Add the following to its `urlpatterns` array: `path('', include('[INSERT NAME OF APP].urls')),`
-* 
+* Add the following to its `urlpatterns` array: 
+  * `path('', include('[INSERT NAME OF APP].urls')),`
+  * It should look like this:
+```
+from django.contrib import admin
+from django.urls import include, path
 
-
+urlpatterns = [
+    path('', include('members.urls')),
+    path('admin/', admin.site.urls),
+]
+```
+Now, you can see your work on the host by running it:
 ```
 python manage.py runserver 0.0.0.0:7860
 ```
