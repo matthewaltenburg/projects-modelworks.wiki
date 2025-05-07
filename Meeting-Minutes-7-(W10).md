@@ -39,6 +39,16 @@
 
 ---
 
+### Decision-making table for React.js:<dr>
+Legend: + = strength/easy/high, ~ = moderate, – = weakness/difficult/low.
+| UI \ Criteria            | Flexibility | Containerizability | Learning Curve | Dev Speed | Community Support | Performance | Real‑time Capabilities | Final Score |
+|--------------------------|:-----------:|:------------------:|:--------------:|:---------:|:-----------------:|:-----------:|:----------------------:|:-----------:|
+| **Gradio UI**            |     +       |         -          |       +        |     +     |        +          |     ~       |           ~            |     3       |
+| **OpenWeb UI**           |     -       |         -          |       ~        |     +     |        ~          |     +       |           +            |     1      |
+| **React.JS UI**          |     +       |         +          |       –        |     ~     |        +          |     +       |           +            |      4      |
+
+---
+
 ## Deliverables & Milestones
 - **UI Milestones:**  
   - Integrate React.JS components for chat interface  
