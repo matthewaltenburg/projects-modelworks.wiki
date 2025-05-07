@@ -18,6 +18,7 @@ It seems like your query is incomplete because it starts with "my name is sarah?
 
 
 **Prompt 2:**  {"query": "what is my name"}
+
 **Response 2:**
 <think>
 Okay, so I need to figure out what the user's asking for. They've given me a query where they just said, "what is my name?" followed by an empty answer box with "my" and then some numbers.
