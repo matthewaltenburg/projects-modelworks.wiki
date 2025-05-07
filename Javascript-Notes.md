@@ -73,3 +73,8 @@ python manage.py runserver 0.0.0.0:7860
 ```
 Then go to `http://localhost:7860/[INSERT NAME OF APP]` to access what you wrote in `[INSERT NAME OF APP]/views.py`
 ![image](https://github.com/user-attachments/assets/b28f5873-d37a-4f60-baab-5d40543cac8d)
+
+### Other Language Integration
+(wip)
+* https://www.w3schools.com/django/django_templates.php
+* https://www.geeksforgeeks.org/how-to-connect-django-with-reactjs/
