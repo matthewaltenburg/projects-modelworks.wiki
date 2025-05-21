@@ -69,7 +69,7 @@ Purpose: Allow the model to successfully recall conversations with a user.
 
 **Current State:** To do
 
-## **Milestone 8: Connect current implementation into AWS Cloud (self-made milestone)**
+## **Milestone 8: Model switching script (self-made milestone)**
 
 Purpose: This model switching feature is directly required for JoeyLLM (when JoeyLLM has an API of some sort to connect).
 
