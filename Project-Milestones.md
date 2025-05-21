@@ -36,9 +36,9 @@ Purpose: Make the AI chatbot accessible via the public-facing Model Works websit
 
 **Current State:** Done
 
-## **Milestone 5: Integrate Real-Time Web Search via Ollama API (By end of Sprint 4)**
+## **Milestone 5: Integrate Real-Time Web Search(By end of Sprint 4)**
 
-Purpose: Enable live web search functionality within the application through an API connected to Ollama, delivering real-time, relevant information to users.
+Purpose: Enable live web search functionality within the application through an API, delivering real-time, relevant information to users.
 
 - Implement direct integration with the Ollama-connected API for live search queries.
 - Optionally develop an abstraction layer for flexibility and maintainability.
