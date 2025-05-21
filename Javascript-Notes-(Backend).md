@@ -100,13 +100,13 @@ pip install flask
 
 ---
 
-## Pt. 2 - Flask
+## Pt. 3 - FastAPI
 
-### Installation and Set-Up
-* Open your Python environment
-```
-source ./app/venv/bin/activate
-```
-* Then, install FastAPI using the following:
+**[need to insert how we got this working]**
 
 ---
+
+## FINAL CHOICE
+
+Ultimately, FastAPI was the only framework that was able to work for all team members, hence it was chosen for our backend.
+
