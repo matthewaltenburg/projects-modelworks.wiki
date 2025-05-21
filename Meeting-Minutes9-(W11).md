@@ -1,7 +1,6 @@
-# Meeting Minutes
+# 📝 Meeting Minutes
 
-**Date:** May 14, 2025
-
+**Date:** May 14, 2025  
 **Attendees:**  
 - Xuan Liu  
 - Tom Nguyen  
@@ -13,75 +12,116 @@
 
 ---
 
-## Agenda
+## 🗣️ Tutor & Stakeholder Feedback
+
+### Feedback from Tutor
+- Clarify delivery strategy and stakeholder coordination.
+- Track JoeyLLM dependencies and define integration plans.
+- Break down large PBIs into smaller sub-tasks.
+- Use sprint reflection to guide next-semester planning.
+
+### Feedback from Matthew
+- Improve communication and feedback loop.
+- Clarify feature priorities for the next sprint (web search, chat history).
+- Matthew confirmed JoeyLLM may be hosted via **Ollama**.
+
+---
+
+## ✅ Current Sprint Status
+
+- The core functionality is **nearing completion**.
+- UI work using **React.js** is nearly done.
+- Remaining tasks are focused on **UI refinements** and groundwork for upcoming features (e.g., chat history and web search).
+
+---
+
+## 🔜 Expectations for Next Sprint
+
+- Implement **basic web search** functionality.  
+- Add **simple chat history** (storage and retrieval).  
+- Work already began this sprint, establishing a strong base for these features.
+
+---
+
+## 🚧 Deferred / Pending Tasks
+
+- **API integration with JoeyLLM** is **not ready** and **not a current priority**.  
+  - Will revisit in a future sprint.  
+  - The team engaged the JoeyLLM team but got unclear responses, so escalated the query to **Matthew** directly.
+
+---
+
+## 🧩 Architecture and Integration Notes
+
+- **Conversation templating** will likely follow formats from **Mistral** or **DeepSeek**, as noted by Matthew.
+- Hosting and API strategy for **JoeyLLM**:
+  - Under consideration: running a **JoeyLLM model via Ollama server container**.
+  - *Matthew mentioned JoeyLLM may be hosted on Ollama in the future.*
+
+---
+
+## 💡 Library/Tooling Considerations
+
+- Exploring use of the **Ollama `chat-history` library**, which is compatible with **JoeyLLM** when deployed via **Ollama**.
+- Aligning the pipeline with this tooling ensures forward compatibility.
+
+---
+
+## ☁️ Cloud Integration Opportunities
+
+- *Matthew noted the team may be eligible for up to **$10,000 in AWS cloud credits per person**.*  
+  - Potential use for **cloud storage, compute resources**, and **scalable deployment**.
+  - AWS integration should be explored for features like chat history persistence, LLM hosting, and web search indexing.
+
+---
+
+## 📌 Agenda Summary
 
 ### Focus for Current Session
-- Good UI (using React.JS)  
-- Chat history （needed but can wait - expected for next sprint)  
-- Sprint backlog  
+- Finalize UI using **React.js**  
+- Acknowledge that **chat history is needed** but can wait until next sprint  
+- Review sprint backlog and prepare PBIs  
 
 ---
 
-## Discussion
+## 📦 Deliverables & Milestones
 
-### Tutor Feedback & Adjusted Strategy
-- **Delivery marking**  
-  - Clarify delivery plan and stakeholder consultation  
-  - Coordinate interaction with JoeyLLM and track dependencies  
-- **Sprint marking**  
-  - Break down oversized issues into smaller sub-tasks  
-- **Reflection**  
-  - Analyze semester outcomes and define next-semester expectations based on velocity  
-- **Sprint 4 planning**  
-  - Prioritize UI enhancements and LangChain features  
-
-### Discussion with Matthew
-- **Feedback loop**  
-  - Improve stakeholder engagement processes  
-  - Confirm Matthew’s expectations  
-- **Next sprint expectations**  
-  - Implement web-search functionality  
-  - Develop simple chat-history feature  
-- **Current stage**  
-  - UI work is nearly done; defer JoeyLLM API integration  
-- **Future integration plans**  
-  - Conversation templating (Mistral/Deepseek derivative)  
-  - Decide on JoeyLLM API implementation later  
-  - Plan to use Ollama server container for LLM hosting  
-
----
-
-## Deliverables & Milestones
 - **UI Milestones:**  
-  - Integrate React.JS components for the chat interface  
-- **Orchestration Tasks:**  
-  - Finalize container setup and embedding model optimization  
-- **PBI Refinement:**  
-  - Define and schedule Chat History feature  
+  - Complete React.js chat interface.  
+
+- **System Orchestration:**  
+  - Finalize container setup and optimize embedding model usage.  
+
+- **Feature Backlog:**  
+  - Refine PBIs for:
+    - Chat History  
+    - Role-based Prompts  
+    - Retrieval-Augmented Generation (RAG)  
 
 ---
 
-## Assignment of Tasks
+## 👥 Task Assignments
+
 - **Jana and Xuan:**  
-  - Work on UI milestones (React.js integration)  
+  - Continue working on React.js UI milestones.  
+
 - **Scarlet and Jaylee:**  
-  - Focus on Docker maintenance 
+  - Maintain Docker infrastructure and container setup.  
+
 - **Arnav, Tom, and Josh:**  
-  - Refine PBIs  
-  - Add Chat History, Role-based Prompts, Retrieval-Augmented Generation (RAG)  
+  - Refine PBIs and prepare new feature tickets for Chat History, Role-based Prompts, and RAG.
 
 ---
 
-## Next Meeting / Sprint Preview
+## 🔄 Next Meeting / Sprint Preview
+
 - **Next Meeting:** May 21, 2025  
-- **Week 11 Preview:**  
-  - Sprint 3 presentation  
-  - Sprint reflection  
+- **Sprint 3 Presentation** and **Sprint Reflection** planned for Week 11
 
 ---
 
-## Action Items (Due by Next Meeting)
-- Identify and delete any dead branches  
-- Create tickets for every development step (e.g., LangChain Chat History)  
-- A nearly finished UI (web search and chat history functionality can wait)
+## ✅ Action Items (Due by Next Meeting)
 
+- Delete any unused or dead branches.  
+- Create tickets for all development tasks (e.g., LangChain Chat History).  
+- Ensure UI is nearly finished — web search and chat history can be delivered in the next sprint.
