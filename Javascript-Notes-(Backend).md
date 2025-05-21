@@ -108,5 +108,11 @@ pip install flask
 
 ## FINAL CHOICE
 
-Ultimately, FastAPI was the only framework that was able to work for all team members, hence it was chosen for our backend.
+| Option                 | recommended | currently working on all devices | easy to set up | Final |
+|------------------------|------------|------------|----------------|-------------|
+| Django | - | - | + | -1 |
+| Flask | + (Elena) | - | - | -1 |
+| FastAPI | + (Elena) | + | + | 3 |
+
+Ultimately, FastAPI was the only framework that was the best for all team members, hence it was chosen for our backend.
 
