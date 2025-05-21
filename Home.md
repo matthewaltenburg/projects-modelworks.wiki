@@ -50,3 +50,4 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 
 ## 🤗 Team
 - [Procedure to Resolve Conflicts](https://github.com/southern-cross-ai/ModelWorks/wiki/Procedure-to-Resolve-Conflicts)
+- [Decision Making Protocol](https://github.com/southern-cross-ai/ModelWorks/wiki/Decision-making-protocol)
