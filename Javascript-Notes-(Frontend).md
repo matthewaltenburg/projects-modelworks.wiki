@@ -106,7 +106,19 @@ import styles from './page.module.css';
 .
 ```
 
+---
 
+## FINAL CHOICE
+
+After going through three possible frontend options, a decision matrix was made to finalise our choice:
+
+| Option                 | recommended | currently working on all devices | easy to set up | Final |
+|------------------------|------------|------------|----------------|-------------|
+| [Gradio](https://github.com/southern-cross-ai/ModelWorks/wiki/Gradio-Notes) | + (Stakeholder), - (Team member x 2) | - | + | -1 |
+| [Open WebUI](https://github.com/southern-cross-ai/ModelWorks/wiki/Open-WebUI-Notes) | + (Stakeholder), - (Team member) | - | - | -2 |
+| NextJS | + (Stakeholder), + (Tutor), + (Team member) | - | - | 1 |
+
+This is why NextJS is Modelworks' current frontend choice.
 
 
 
