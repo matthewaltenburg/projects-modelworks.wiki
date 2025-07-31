@@ -22,3 +22,4 @@
 ### Tips and Tricks
 
 * Again, issues may arise depending on what device you are working on.  In that case, please communicate with Modelworks team members, or seek out sources on the internet.
+* Furthermore, AI usage (such as [Claude.ai](https://claude.ai/)) is allowed for any necessary troubleshooting.
