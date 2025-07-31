@@ -5,7 +5,7 @@
 * *(from here, instructions may vary)*
   * **PERSONAL VERSION**
     * Open WSL
-    * Create a python environment (if you haven't already)
+    * Create a python environment (if you haven't already): `python -m venv venv`
     * Open your python environment (using the `source venv` command)
       * (keep in mind that you might need to run `pip install openai` in your environment)
     * Run `main.py`
