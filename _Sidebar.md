@@ -57,4 +57,5 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ### Semester 2
 - [Week 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-11-(W1))
 
+---
 
