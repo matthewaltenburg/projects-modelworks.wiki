@@ -12,7 +12,7 @@
     * You should now be able to talk to JoeyLLM!
   * **DEPLOYABLE VERSION**
     * Find a suitable repository (e.g. `/app/api/chat/`)
-    * Create a `route.ts` file based on the `main.py` file you downloaded
+    * Create (or adjust) a `route.ts` file based on the `main.py` file you downloaded
     * Link the file to your program somehow (depending on how you will implement it)
       * In the context of NextJS (more information found [here](https://github.com/southern-cross-ai/ModelWorks/wiki/Javascript-Notes-(Frontend))), the `route.ts` file was linked in the following way under `app/page.tsx`:
 
