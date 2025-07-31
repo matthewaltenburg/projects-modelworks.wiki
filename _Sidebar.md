@@ -46,6 +46,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [Week 10](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-8-(W10))
 - [Week 11](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes9-(W11))
 - [Week 12](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-minutes-10-(W12))
+- [Week 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-11-(W1))
 
 ---
 
