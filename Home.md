@@ -36,6 +36,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ---
 
 ## 🗓 Meeting Minutes
+Semester 1
 - [Week 3](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-1-(W3))
 - [Week 4](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-2-(W4))
 - [Week 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-3-(W5))
