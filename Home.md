@@ -5,24 +5,31 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ---
 
 ## 📚 Main
+
+**Product Information**
+- 🦘 **!!** [JoeyLLM Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/JoeyLLM-Guide) **!!** 🦘 
 - [Shared Product Vision](https://github.com/southern-cross-ai/ModelWorks/wiki/Shared-Product-Vision)
 - [Personas, Scenarios, & User Stories](https://github.com/southern-cross-ai/ModelWorks/wiki/Personas,-Scenarios,-&-User-Stories)
-- [Project Milestones](https://github.com/southern-cross-ai/ModelWorks/wiki/Project-Milestones)
-- [Story Point Estimation Algorithm](https://github.com/southern-cross-ai/ModelWorks/wiki/Story-Point-Estimation-Strategy)
 
+---
+
+## 🤗 Team
+- [Procedure to Resolve Conflicts](https://github.com/southern-cross-ai/ModelWorks/wiki/Procedure-to-Resolve-Conflicts)
+- [Project Milestones](https://github.com/southern-cross-ai/ModelWorks/wiki/Project-Milestones)
+- [Decision Making Protocol](https://github.com/southern-cross-ai/ModelWorks/wiki/Decision-making-protocol)
+- [Story Point Estimation Algorithm](https://github.com/southern-cross-ai/ModelWorks/wiki/Story-Point-Estimation-Strategy)
 ---
 
 ## 🔧 Admin
 - [Github Agile Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Agile-Guide)
 - [Github Documentation Guide](https://github.com/southern-cross-ai/ModelWorks/wiki/Github-Documentation-Guide)
 - [Troubleshooting](https://github.com/southern-cross-ai/ModelWorks/wiki/Troubleshooting)
-- **Useful Commands** *(WIP)*
 
 ---
 
 ## 🛠 Tools
 - [Gradio Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Gradio-Notes)
-- Javascript Notes
+- Javascript Notes (split into two)
   - [Backend](https://github.com/southern-cross-ai/ModelWorks/wiki/Javascript-Notes-(Backend))
   - [Frontend](https://github.com/southern-cross-ai/ModelWorks/wiki/Javascript-Notes-(Frontend))
 - [Ollama Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Ollama-Notes)
@@ -50,8 +57,4 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ### Semester 2
 - [Week 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-11-(W1))
 
----
 
-## 🤗 Team
-- [Procedure to Resolve Conflicts](https://github.com/southern-cross-ai/ModelWorks/wiki/Procedure-to-Resolve-Conflicts)
-- [Decision Making Protocol](https://github.com/southern-cross-ai/ModelWorks/wiki/Decision-making-protocol)
