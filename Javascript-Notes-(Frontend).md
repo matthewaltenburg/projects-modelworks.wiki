@@ -44,6 +44,9 @@ npm run dev
 * After this, you will be able to find your page at [http://localhost:3000/](http://localhost:3000/) (demonstration is below):
 <img alt="image" src="https://github.com/user-attachments/assets/d6ccb410-6cb4-498b-8674-a0dd270ab907" />
 
+* If port 3000 is unavailable, NextJS will automatically move to the next available one (in this case, it's port 3001):
+<img alt="image" src="https://github.com/user-attachments/assets/f206d280-92dc-43fc-8d08-d29bf7f06159" />
+
 
 ### Making Pages
 
