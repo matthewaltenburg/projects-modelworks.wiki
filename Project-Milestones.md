@@ -36,7 +36,7 @@ Purpose: Make the AI chatbot accessible via the public-facing Model Works websit
 
 **Current State:** Done
 
-## **Milestone 5: Integrate Real-Time Web Search(By end of Sprint 4)**
+## **Milestone 5: Integrate Real-Time Web Search(By end of Sprint 4/5)**
 
 Purpose: Enable live web search functionality within the application through an API, delivering real-time, relevant information to users.
 
@@ -48,7 +48,7 @@ Purpose: Enable live web search functionality within the application through an 
 
 **Current State:** In Progress
 
-## **Milestone 6: Connect current implementation into AWS Cloud (By end of Sprint 4)**
+## **Milestone 6: Connect current implementation into AWS Cloud (By end of Sprint 4/5)**
 
 Purpose: Storage for data, getting more computing power, automation, allows access to AWS tools, and hosting applications.
 
@@ -59,7 +59,7 @@ Purpose: Storage for data, getting more computing power, automation, allows acce
 
 **Current State:** To do
 
-## **Milestone 7: Chat history functionality (By end of Sprint 4)**
+## **Milestone 7: Chat history functionality (By end of Sprint 4/5)**
 
 Purpose: Allow the model to successfully recall conversations with a user. 
 
