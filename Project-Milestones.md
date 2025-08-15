@@ -69,7 +69,7 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 
 ---
 
-## Milestone 8: Agent Functionality & Integration (End of Sprint 4 — Carrying forward to Sprint 5)
+## Milestone 8: Agent Functionality & Integration (End of Sprint 5)
 
 **Purpose:** Enable agents to interpret user input, execute predefined functions, and integrate with external services.
 
@@ -81,7 +81,7 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 
 ---
 
-## Milestone 9: Develop Workflow Templates & Reusable Architecture (End of Sprint 4 — Carrying forward to Sprint 5)
+## Milestone 9: Develop Workflow Templates & Reusable Architecture (End of Sprint 5)
 
 **Purpose:** Create reusable AI pipeline components and templates to streamline development across multiple projects.
 
