@@ -33,6 +33,10 @@ What import alias would you like configured? @/*
 ```
 cd [INSERT NAME]
 ```
+* You might also need to run the following for a `.next` directory:
+```
+npm install next
+```
 
 * And then run the following:
 
