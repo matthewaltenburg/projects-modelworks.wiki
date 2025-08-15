@@ -45,26 +45,50 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 
 **Current State:** To do
 
-## **Milestone 6: Integrate Real-Time Web Search(By end of Sprint 4 -- carrying forward for Sprint 5)**
+---
 
-Purpose: Enable live web search functionality within the application through an API, delivering real-time, relevant information to users.
+## Milestone 6: Integrate Real-Time Web Search (End of Sprint 4 — Carrying forward to Sprint 5)
 
-- Implement direct integration with the Ollama-connected API for live search queries.
-- Optionally develop an abstraction layer for flexibility and maintainability.
-- Add a caching mechanism to reduce redundant API calls and improve performance.
-- Ensure robust error handling, logging, and resilience to network/API failures.
-- Success: Feature delivers real-time, accurate results in-app; passes all tests; fully documented and secure.
+**Purpose:** Enable the application to retrieve information from a provided link in real time, delivering relevant data to users.
 
-**Current State:** In Progress
+- Integrate the ability to pull information from a provided link.  
+- Ensure real-time retrieval and presentation of relevant data.  
+- **Success:** Demonstrate the system fetching data accurately from the link.  
+**Current Status:** To do  
 
-## **Milestone 7: Chat history functionality (By end of Sprint 4 -- carrying forward for Sprint 5)**
+---
 
-Purpose: Allow the model to successfully recall conversations with a user. 
+## Milestone 7: Chat History Functionality (End of Sprint 4 — Carrying forward to Sprint 5)
 
-- Model remembers AI's and user's conversations.
-- Potential: Have multiple chat pages (just like Chat-GPT). Each page should have its own conversation memory. Should not mix conversations nor should it forget conversations.
-- Store conversation history on AWS Cloud. 
+**Purpose:** Enable the model to remember and store both AI and user conversations for future reference.
 
-**Current State:** To do
+- Store conversation history as a list.  
+- Ensure the model recalls both AI and user interactions.  
+- **Success:** Verify the model can reference previous conversations accurately.  
+**Current Status:** To do  
+
+---
+
+## Milestone 8: Agent Functionality & Integration (End of Sprint 4 — Carrying forward to Sprint 5)
+
+**Purpose:** Enable agents to interpret user input, execute predefined functions, and integrate with external services.
+
+- Agents interpret user input into designed/predefined function calls.  
+- Explore integration with other software/services (e.g., Google Calendar, Drive).  
+- Develop chatbots and agents for enhanced workflows.  
+- **Success:** Demonstrate agents performing tasks and integrating with external services.  
+**Current Status:** To do  
+
+---
+
+## Milestone 9: Develop Workflow Templates & Reusable Architecture (End of Sprint 4 — Carrying forward to Sprint 5)
+
+**Purpose:** Create reusable AI pipeline components and templates to streamline development across multiple projects.
+
+- Write classes implementing AI pipelines reusable in multiple settings.  
+- Develop common components to be frequently used across projects.  
+- **Success:** Demonstrate reusability of components in different AI workflows.  
+**Current Status:** To do  
+
 
 
