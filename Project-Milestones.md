@@ -36,7 +36,7 @@ Purpose: Make the AI chatbot accessible via the public-facing Model Works websit
 
 **Current State:** Done
 
-## **Milestone 5: Integrate Real-Time Web Search(By end of Sprint 4/5)**
+## **Milestone 5: Integrate Real-Time Web Search(By end of Sprint 4 -- carrying forward for Sprint 5)**
 
 Purpose: Enable live web search functionality within the application through an API, delivering real-time, relevant information to users.
 
@@ -48,18 +48,7 @@ Purpose: Enable live web search functionality within the application through an 
 
 **Current State:** In Progress
 
-## **Milestone 6: Connect current implementation into AWS Cloud (By end of Sprint 4/5)**
-
-Purpose: Storage for data, getting more computing power, automation, allows access to AWS tools, and hosting applications.
-
-- Store files, databases, and datasets (helps with features such as chat history).
-- Hosting the website and/or software. 
-- Run virtual servers and perform high-performance computing.
-- For future use this allows us to get access to AWS tooling which can help for (automation, CI/CD pipeline, networking security and monitoring). 
-
-**Current State:** To do
-
-## **Milestone 7: Chat history functionality (By end of Sprint 4/5)**
+## **Milestone 6: Chat history functionality (By end of Sprint 4 -- carrying forward for Sprint 5)**
 
 Purpose: Allow the model to successfully recall conversations with a user. 
 
@@ -69,7 +58,7 @@ Purpose: Allow the model to successfully recall conversations with a user.
 
 **Current State:** To do
 
-## **Milestone 8: Model switching script (self-made milestone)**
+## **Milestone 7: Model switching script (Future Milestone)**
 
 Purpose: This model switching feature is directly required for JoeyLLM (when JoeyLLM has an API of some sort to connect).
 
