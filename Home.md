@@ -39,7 +39,7 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 - [Open WebUI Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Open-WebUI-Notes)
 - [Web Search Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Web-Search-Notes)
 - [Chat History Notes](https://github.com/southern-cross-ai/ModelWorks/wiki/Conversation-History-Notes)
-- [VLLM] (https://github.com/southern-cross-ai/ModelWorks/wiki/VLLM)
+- [VLLM](https://github.com/southern-cross-ai/ModelWorks/wiki/VLLM)
 
 ---
 
