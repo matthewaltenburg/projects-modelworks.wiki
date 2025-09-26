@@ -108,5 +108,23 @@ Front-end demos run seamlessly through the Joey LLM API without relying on inter
 **Current Status:**  
 In Progress  
 
+---
+
+## Milestone 11: Showcase Preparation (End of Sprint 7)
+
+**Purpose:**  
+Deliver final showcase materials — a poster, script, and video — to present the project’s progress and outcomes over the year.  
+
+- Design and finalize the project poster (due October 10, 5:00pm) using tools such as Canva or Miro.  
+- Draft and refine a script to clearly communicate the 18 weeks of project progress.  
+- Record and edit a video presentation based on the script.  
+- Ensure all materials align with showcase requirements and are easy for observers to follow.  
+
+**Success:**  
+Poster submitted by the deadline, and both the script and video are completed and ready to present at the showcase.  
+
+**Current Status:**  
+In progress 
+
 
 
