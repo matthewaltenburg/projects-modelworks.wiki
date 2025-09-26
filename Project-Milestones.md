@@ -110,7 +110,7 @@ In Progress
 
 ---
 
-## Milestone 11: Showcase Preparation (End of Sprint 7)
+## Milestone 11: Showcase Preparation (End of Sprint 6)
 
 **Purpose:**  
 Deliver final showcase materials — a poster, script, and video — to present the project’s progress and outcomes over the year.  
