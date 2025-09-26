@@ -54,7 +54,7 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 - Integrate the ability to pull information from a provided link.  
 - Ensure real-time retrieval and presentation of relevant data.  
 - **Success:** Demonstrate the system fetching data accurately from the link.  
-**Current Status:** To do  
+**Current Status:** Done
 
 ---
 
@@ -77,7 +77,7 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 - Explore integration with other software/services (e.g., Google Calendar, Drive).  
 - Develop chatbots and agents for enhanced workflows.  
 - **Success:** Demonstrate agents performing tasks and integrating with external services.  
-**Current Status:** To do  
+**Current Status:** Done
 
 ---
 
@@ -88,7 +88,25 @@ Purpose: This model switching feature is directly required for JoeyLLM (when Joe
 - Write classes implementing AI pipelines reusable in multiple settings.  
 - Develop common components to be frequently used across projects.  
 - **Success:** Demonstrate reusability of components in different AI workflows.  
-**Current Status:** To do  
+**Current Status:** Done
+
+---
+
+## Milestone 10: Joey LLM API Integration (End of Sprint 6)
+
+**Purpose:**  
+Establish a stable connection between the Model Works middleware and the Joey LLM API to enable end-to-end demo workflows.  
+
+- Finalize and adapt middleware request/response handling to match Joey LLM API format.  
+- Implement integration layer to connect front-end prompts through middleware to the Joey LLM.  
+- Prepare and run integration test cases to validate prompt–response flow.  
+- Document the integration process for future reference.  
+
+**Success:**  
+Front-end demos run seamlessly through the Joey LLM API without relying on internal AI application.  
+
+**Current Status:**  
+In Progress  
 
 
 
