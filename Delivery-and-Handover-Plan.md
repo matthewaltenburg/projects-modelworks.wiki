@@ -7,8 +7,8 @@ This guide is intended to index the available materials for potential successors
   * of JoeyLLM
   * of the backend and frontend
   * of Github and other administrative tools
-* Unfinished Work (good to pick up on or potentially scrap)
 * Previous/Completed Work (good to use as a basis for future endeavours)
+* Unfinished Work (loose ends to pick up on or potentially scrap)
 * Other supplementary information (i.e. Tips and Tricks, Administrative and Housekeeping practices)
 
 ## READING
