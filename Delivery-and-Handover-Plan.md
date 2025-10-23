@@ -1,9 +1,9 @@
 ![banner of joeyllm logo](https://avatars.githubusercontent.com/u/159676205?s=200&v=4) 
-# PROJECT MODELWORKS 🦘 DELIVERY AND HANDOVER PLAN
+# PROJECT MODELWORKS - `🦘 DELIVERY AND HANDOVER PLAN`
 
 ***
 
-## ☀️ BRIEF
+## ☀️ - BRIEF
 
 Project Modelworks is a collaborative effort to produce meaningful findings on the development and application of the JoeyLLM AI model.  This is done by creating specialised APIs for both advanced artificial intelligence research and everyday applications. Practices in line with Agile Project Management and general team building have ensured a consistent stream of deliverables.
 
@@ -18,7 +18,7 @@ This guide is intended to index the available materials for potential successors
 
 ***
 
-## 📖 READING
+## 📖 - READING
 
 * **`project-modelworks` Wiki** - Located at the Wiki tab in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/wiki)**)
 > Useful for trying to find one's footing when taking over this project (or similar).
@@ -36,7 +36,7 @@ This guide is intended to index the available materials for potential successors
 
 ***
 
-## 🛠️ DEMOS
+## 🛠️ - DEMOS
 
 ### Official
 > These are all demos that are intended to be for public use and demonstrations of the LLM's capabilities.  These should be mostly complete, with only a few minor changes to tweak (i.e. hooking up the JoeyLLM interface)
@@ -66,7 +66,7 @@ This guide is intended to index the available materials for potential successors
 
 ***
 
-## 🤝 SUPPORT
+## 🤝 - SUPPORT
 
 * General Contributing Guide
   * Fork the repository
