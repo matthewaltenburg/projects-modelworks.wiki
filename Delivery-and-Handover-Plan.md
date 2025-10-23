@@ -1,9 +1,18 @@
 ## BRIEF
 
-xxx
+This guide is intended to index the available materials for potential successors of Project Modelworks.  This will cover the following aspects that are deemed "helpful" when taking over the project:
+* Required Knowledge
+  * of JoeyLLM
+  * of the backend and frontend
+  * of Github and other administrative tools
+* Administrative Practices and Housekeeping
+* Unfinished Work (good to pick up on or potentially scrap)
+* Previous completed work (good to use as a basis for future endeavours)
+* Other supplementary information (i.e. Tips and Tricks)
 
 ## READING
 * **`project-modelworks` Wiki** - Located at the Wiki tab in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/wiki)**)
+> Useful for trying to find one's footing when taking over this project (or similar).
   * Contains the following:
     * [Product Information](https://github.com/joeyllm/projects-modelworks/wiki#-main) (JoeyLLM Set-Up, Product Vision, Personas, Scenarios, User Stories)
     * [General Administrative and Housekeeping Help](https://github.com/joeyllm/projects-modelworks/wiki#-admin)
@@ -15,12 +24,14 @@ xxx
 ## DEMOS
 
 ### Official
+> These are all demos that are intended to be for public use and demonstrations of the LLM's capabilities.  These should be mostly complete, with only a few minor changes to tweak (i.e. hooking up the JoeyLLM interface)
 * **Clinical Coder** Demonstration - Located in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/tree/clinical-coder-final)**)
   * Set-Up Instructions in branch [README.md](https://github.com/joeyllm/projects-modelworks/blob/clinical-coder-final/README.md), along with content brief.
 * **Clinical Trials** Demonstration - Located in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/tree/clinical-trials-chat-api)**)
   * Set-Up Instructions in branch [README.md](https://github.com/joeyllm/projects-modelworks/blob/clinical-trials-chat-api/README.md), along with content brief.
 
 ### Experimental / W.I.P.
+> These are demos that are not intended for public use, but can be used to experiment LLM capabilities with (e.g. its RAG, Web Search, model switching capabilities).  These are also not completed at all as a result (but can be picked up upon).
 * **JoeyLLM Chat Interface** (with RAG and Chat History support) - Located in `web-joeyllmchatinterface` fork (**[source](https://github.com/j-sawn/web-joeyllmchatinterface)**)
   * Set-Up Instructions in fork [README.md](https://github.com/j-sawn/web-joeyllmchatinterface/blob/main/README.md)
   * Further content found in the fork [wiki](https://github.com/j-sawn/web-joeyllmchatinterface/wiki), containing the following:
@@ -29,6 +40,7 @@ xxx
     * Handover-related instructions on how to fill in for any unfinished features
 
 ### Other
+> These are smaller demos used to demonstrate the LLM's capabilities and how it may be used at a lower level than the ones listed as 'official'.  All demos should be complete and need no further adjustments (although developers are free to add to them for their own endeavours).
 * **Text to SQL** Microservice - Located in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/tree/sql)**)
   * Set-Up Instructions in branch [README.md](https://github.com/joeyllm/projects-modelworks/blob/sql/README.md), along with content brief.
 * **PDF Reader** - Located in `yxllm` repository [source](https://github.com/matthewaltenburg/yxllm)
