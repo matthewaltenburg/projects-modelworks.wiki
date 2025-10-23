@@ -1,3 +1,8 @@
+![banner of joeyllm logo](https://avatars.githubusercontent.com/u/159676205?s=200&v=4) 
+# PROJECT MODELWORKS - DELIVERY AND HANDOVER PLAN
+
+***
+
 ## BRIEF
 
 Project Modelworks is a collaborative effort to produce meaningful findings on the development and application of the JoeyLLM AI model.  This is done by creating specialised APIs for both advanced artificial intelligence research and everyday applications. Practices in line with Agile Project Management and general team building have ensured a consistent stream of deliverables.
@@ -11,6 +16,8 @@ This guide is intended to index the available materials for potential successors
 * Unfinished Work (loose ends to pick up on or potentially scrap)
 * Other supplementary information (i.e. Tips and Tricks, Administrative and Housekeeping practices)
 
+***
+
 ## READING
 
 * **`project-modelworks` Wiki** - Located at the Wiki tab in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/wiki)**)
@@ -22,6 +29,8 @@ This guide is intended to index the available materials for potential successors
       * **IMPORTANT:** NextJS-specific content is in the '**Javascript Notes (Frontend) page**' (**[here](https://github.com/joeyllm/projects-modelworks/wiki/Javascript-Notes-(Frontend))**)
     * [Team Proceedings](https://github.com/joeyllm/projects-modelworks/wiki#-team)
       * Including [Meeting Minutes](https://github.com/joeyllm/projects-modelworks/wiki#-meeting-minutes)
+
+***
 
 ## DEMOS
 
@@ -50,6 +59,9 @@ This guide is intended to index the available materials for potential successors
 * **Policy Reader** for Company Use Case - Located in `jpllm` repository [source](https://github.com/matthewaltenburg/jpllm)
   * Set-Up Instructions follow basic Next.JS set-up (`npm run dev`, or see and apply [the instructions in this wiki page](https://github.com/j-sawn/web-joeyllmchatinterface/wiki/BASICS-%E2%80%90-Set%E2%80%90Up) appropriately)
 
+***
+
 ## SUPPORT
 
-(??? should we add this?)
+* [JoeyLLM Discord](https://discord.gg/nvVkJShz6K)
+  * The developers of JoeyLLM possess a range of experiences, which is useful in trying to find help if you need any.
