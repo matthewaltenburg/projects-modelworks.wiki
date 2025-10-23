@@ -2,6 +2,16 @@
 
 xxx
 
+## READING
+* **`project-modelworks` Wiki** - Located at the Wiki tab in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/wiki)**)
+  * Contains the following:
+    * [Product Information](https://github.com/joeyllm/projects-modelworks/wiki#-main) (JoeyLLM Set-Up, Product Vision, Personas, Scenarios, User Stories)
+    * [General Administrative and Housekeeping Help](https://github.com/joeyllm/projects-modelworks/wiki#-admin)
+    * [Research and Findings on Tools Used](https://github.com/joeyllm/projects-modelworks/wiki#-tools)
+      * **IMPORTANT:** NextJS-specific content is in the '**Javascript Notes (Frontend) page**' (**[here](https://github.com/joeyllm/projects-modelworks/wiki/Javascript-Notes-(Frontend))**)
+    * [Team Proceedings](https://github.com/joeyllm/projects-modelworks/wiki#-team)
+      * Including [Meeting Minutes](https://github.com/joeyllm/projects-modelworks/wiki#-meeting-minutes)
+
 ## DEMOS
 
 ### Official
