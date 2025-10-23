@@ -43,19 +43,17 @@ Welcome to the ModelWorks Wiki! Use the links below to navigate our resources qu
 ---
 
 ## 🗓 Meeting Minutes
-### Semester 1
-- [Week 3](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-1-(W3))
-- [Week 4](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-2-(W4))
-- [Week 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-3-(W5))
-- [Week 6](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-4-(W6))
-- [Week 7](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-5-(W7))
-- [Week 8](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-6-(W8))
-- [Week 9](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes7-(W9))
-- [Week 10](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-8-(W10))
-- [Week 11](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes9-(W11))
-- [Week 12](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-minutes-10-(W12))
-### Semester 2
-- [Week 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-11-(W1))
+- [Meeting Minute 1](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-1-(W3))
+- [Meeting Minute 2](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-2-(W4))
+- [Meeting Minute 3](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-3-(W5))
+- [Meeting Minute 4](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-4-(W6))
+- [Meeting Minute 5](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-5-(W7))
+- [Meeting Minute 6](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-6-(W8))
+- [Meeting Minute 7](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes7-(W9))
+- [Meeting Minute 8](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-8-(W10))
+- [Meeting Minute 9](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes9-(W11))
+- [Meeting Minute 10](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-minutes-10-(W12))
+- [Meeting Minute 11](https://github.com/southern-cross-ai/ModelWorks/wiki/Meeting-Minutes-11-(W1))
 
 ---
 
