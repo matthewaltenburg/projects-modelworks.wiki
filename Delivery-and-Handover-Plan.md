@@ -1,16 +1,18 @@
 ## BRIEF
 
+Project Modelworks is a collaborative effort to produce meaningful findings on the development and application of the JoeyLLM AI model.  This is done by creating specialised APIs for both advanced artificial intelligence research and everyday applications. Practices in line with Agile Project Management and general team building have ensured a consistent stream of deliverables.
+
 This guide is intended to index the available materials for potential successors of Project Modelworks.  This will cover the following aspects that are deemed "helpful" when taking over the project:
 * Required Knowledge
   * of JoeyLLM
   * of the backend and frontend
   * of Github and other administrative tools
-* Administrative Practices and Housekeeping
 * Unfinished Work (good to pick up on or potentially scrap)
-* Previous completed work (good to use as a basis for future endeavours)
-* Other supplementary information (i.e. Tips and Tricks)
+* Previous/Completed Work (good to use as a basis for future endeavours)
+* Other supplementary information (i.e. Tips and Tricks, Administrative and Housekeeping practices)
 
 ## READING
+
 * **`project-modelworks` Wiki** - Located at the Wiki tab in `project-modelworks` repository (**[source](https://github.com/joeyllm/projects-modelworks/wiki)**)
 > Useful for trying to find one's footing when taking over this project (or similar).
   * Contains the following:
