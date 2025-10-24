@@ -1,3 +1,10 @@
+---
+
+> # ‼️ IMPORTANT: Please visit the following links for Project Delivery and Handover: ‼️ 
+## > [DELIVERY AND HANDOVER PLAN](https://github.com/joeyllm/projects-modelworks/wiki/Delivery-and-Handover-Plan/) 
+## > [REPOSITORY README.MD](https://github.com/joeyllm/projects-modelworks/blob/main/README.md)
+---
+
 # ModelWorks Wiki
 
 Welcome to the ModelWorks Wiki! Use the links below to navigate our resources quickly.
